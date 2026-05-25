@@ -1,0 +1,43 @@
+name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score
+Statue of Liberty,activity,landmark,4.7,98000,40.6892,-74.0445,3,0.98
+Central Park,activity,park,4.8,275000,40.7829,-73.9654,0,0.97
+Times Square,activity,attraction,4.7,230000,40.7580,-73.9855,0,0.96
+Empire State Building,activity,landmark,4.7,112000,40.7484,-73.9857,3,0.95
+Brooklyn Bridge,activity,landmark,4.8,78000,40.7061,-73.9969,0,0.94
+Rockefeller Center,activity,landmark,4.7,185000,40.7587,-73.9787,2,0.92
+The High Line,activity,park,4.7,63000,40.7480,-74.0048,0,0.91
+Museum of Modern Art,activity,museum,4.6,52000,40.7614,-73.9776,3,0.90
+Grand Central Terminal,activity,landmark,4.7,75000,40.7527,-73.9772,0,0.89
+One World Trade Center,activity,landmark,4.7,61000,40.7127,-74.0134,3,0.93
+9/11 Memorial & Museum,activity,museum,4.8,72000,40.7115,-74.0134,3,0.94
+The Metropolitan Museum of Art,activity,museum,4.8,82000,40.7794,-73.9632,3,0.95
+American Museum of Natural History,activity,museum,4.6,21000,40.7813,-73.9739,3,0.88
+Bryant Park,activity,park,4.7,96000,40.7536,-73.9832,0,0.86
+Washington Square Park,activity,park,4.6,43000,40.7308,-73.9973,0,0.84
+St. Patrick's Cathedral,activity,landmark,4.8,38000,40.7585,-73.9760,0,0.86
+The Vessel,activity,attraction,4.3,32000,40.7538,-74.0022,0,0.74
+Hudson Yards,activity,attraction,4.5,27000,40.7540,-74.0027,0,0.78
+Flatiron Building,activity,landmark,4.6,18000,40.7411,-73.9897,0,0.80
+Chrysler Building,activity,landmark,4.6,11000,40.7516,-73.9755,0,0.78
+New York Public Library,activity,landmark,4.7,22000,40.7532,-73.9822,0,0.83
+Radio City Music Hall,activity,landmark,4.7,26000,40.7600,-73.9800,2,0.82
+Madison Square Garden,activity,attraction,4.6,39000,40.7505,-73.9934,3,0.80
+Chelsea Market,activity,attraction,4.5,54000,40.7424,-74.0060,2,0.81
+SoHo,activity,attraction,4.5,19000,40.7233,-74.0030,0,0.76
+Little Island,activity,park,4.6,9000,40.7420,-74.0105,0,0.77
+Union Square,activity,park,4.5,34000,40.7359,-73.9911,0,0.73
+Battery Park,activity,park,4.6,35000,40.7033,-74.0170,0,0.79
+Ellis Island,activity,museum,4.6,8900,40.6995,-74.0396,3,0.85
+The Cloisters,activity,museum,4.8,8500,40.8649,-73.9317,3,0.75
+Guggenheim Museum,activity,museum,4.4,26000,40.7830,-73.9590,3,0.83
+Whitney Museum of American Art,activity,museum,4.5,17000,40.7396,-74.0089,3,0.79
+Intrepid Sea Air & Space Museum,activity,museum,4.6,34000,40.7645,-73.9996,3,0.82
+Brooklyn Museum,activity,museum,4.7,12000,40.6712,-73.9636,2,0.74
+Prospect Park,activity,park,4.7,42000,40.6602,-73.9690,0,0.75
+Brooklyn Botanic Garden,activity,park,4.6,17000,40.6676,-73.9632,2,0.76
+Coney Island,activity,attraction,4.4,35000,40.5749,-73.9850,1,0.77
+Yankee Stadium,activity,attraction,4.7,49000,40.8296,-73.9262,3,0.72
+Apollo Theater,activity,landmark,4.6,5200,40.8100,-73.9500,2,0.70
+South Street Seaport,activity,attraction,4.5,16000,40.7068,-74.0037,1,0.73
+Roosevelt Island Tramway,activity,attraction,4.5,6800,40.7614,-73.9642,1,0.71
+Governors Island,activity,park,4.6,6100,40.6895,-74.0168,1,0.72
