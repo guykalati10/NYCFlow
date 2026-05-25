@@ -1,0 +1,21 @@
+name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score
+Ess-a-Bagel,restaurant,breakfast,4.6,9800,40.7558,-73.9705,2,8.7
+Clinton St. Baking Company,restaurant,breakfast,4.4,6200,40.7213,-73.9838,2,8.5
+Russ & Daughters Cafe,restaurant,breakfast,4.5,4100,40.7196,-73.9898,3,8.6
+Katz's Delicatessen,restaurant,lunch,4.5,45000,40.7222,-73.9874,3,9.3
+Joe's Pizza,restaurant,lunch,4.5,16000,40.7306,-74.0027,1,8.9
+Shake Shack Madison Square Park,restaurant,lunch,4.3,7300,40.7415,-73.9881,2,8.1
+Carbone,restaurant,dinner,4.4,3100,40.7279,-74.0001,4,8.8
+The Halal Guys,restaurant,dinner,4.3,11500,40.7618,-73.9793,1,8.2
+Central Park,activity,parks,4.8,275000,40.7829,-73.9654,0,9.8
+Bryant Park,activity,parks,4.7,96000,40.7536,-73.9832,0,8.9
+The High Line,activity,parks,4.7,63000,40.7480,-74.0048,0,9.1
+The Metropolitan Museum of Art,activity,museums,4.8,82000,40.7794,-73.9632,3,9.7
+Museum of Modern Art,activity,museums,4.6,52000,40.7614,-73.9776,3,9.2
+American Museum of Natural History,activity,museums,4.6,21000,40.7813,-73.9739,3,9.0
+Blue Note Jazz Club,activity,music,4.5,3900,40.7308,-74.0007,3,8.6
+Rockwood Music Hall,activity,music,4.5,1900,40.7221,-73.9886,2,8.0
+Brooklyn Bowl,activity,music,4.3,3200,40.7219,-73.9575,2,8.1
+Le Bain,activity,nightlife,4.0,2500,40.7408,-74.0083,3,8.0
+230 Fifth Rooftop Bar,activity,nightlife,4.2,18000,40.7441,-73.9880,3,8.4
+Comedy Cellar,activity,nightlife,4.7,7200,40.7300,-74.0006,2,8.8
