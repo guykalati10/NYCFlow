@@ -1,0 +1,231 @@
+name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score
+"Breakfast, Lunch & Brunch Restaurant of Park Slope",breakfast,food,5.0,5,40.6669558,-73.9918603,0,0.612
+CafeDelia,breakfast,food,4.9,434,40.7311025,-73.9933102,3,0.12
+Terrace Restaurant & Bakery,breakfast,food,4.8,562,40.6742312,-73.9823146,2,0.32
+Mundo Latino Restaurant & Bakery,breakfast,food,4.7,29,40.8148562,-73.9967246,1,0.279
+Roma Coffee Bar Restaurant & Pizzeria,breakfast,food,4.7,987,40.8756134,-74.1385676,2,0.689
+La Casona Cafe Restaurant,breakfast,food,4.7,189,40.9053308,-74.1475929,1,0.641
+Take Away & Cafe,breakfast,food,4.6,140,40.6347725,-74.0266518,1,0.814
+Victory Sweet Shop/Victory Garden Cafe,breakfast,food,4.5,372,40.7730857,-73.9054343,2,0.17
+Yemen Cafe,breakfast,food,4.5,1456,40.6305163,-74.0220856,2,0.438
+Aroma De Cafe Restaurant & Bakery,breakfast,food,4.5,473,40.866112,-74.1058208,1,0.124
+Junior's Restaurant & Bakery,breakfast,food,4.4,11444,40.6901493,-73.9818736,2,0.275
+The Little Food Cafe,breakfast,food,4.4,654,40.6575153,-74.1300022,1,0.504
+Bridge Coffee Shop,breakfast,food,4.4,324,40.7022222,-73.9844444,1,0.121
+Chapin Restaurant & Bakery,breakfast,food,4.4,23,40.7037947,-74.0801455,0,0.259
+Sarita's Restaurant & Bakery,breakfast,food,4.4,24,40.8129273,-74.0031578,0,0.62
+Sabor de Colombia Restaurant and Bakery,breakfast,food,4.3,482,40.6471804,-74.007895,2,0.536
+Wadadli Style Caribbean Restaurant & Bakery,breakfast,food,4.3,20,40.7143124,-74.0759552,1,0.276
+Istanbul Cafe and Restaurant,breakfast,food,4.3,1185,40.882406,-74.146421,2,0.571
+Cafe Milano Pizzeria and Restaurant,breakfast,food,4.2,358,40.6310462,-74.1029363,2,0.748
+J&V Grill Restaurant Cafeteria,breakfast,food,4.2,616,40.7699637,-74.1827351,1,0.105
+Antojos Colombianos Restaurant & Bakery,breakfast,food,4.2,513,40.747287,-74.1525308,2,0.745
+Sebas Restaurant and Bakery,breakfast,food,4.2,191,40.8559399,-74.024998,2,0.659
+San Francisco Cafe & Restaurant,breakfast,food,4.2,86,40.7897671,-74.0145363,0,0.372
+El Olivo Restaurant & Cafe,breakfast,food,4.1,208,40.8423458,-74.001187,1,0.224
+Pio Pio Cafe & Restaurant 63,breakfast,food,4.1,409,40.7900769,-74.0101226,1,0.866
+CAFE TROPICAL RESTAURANT,breakfast,food,4.1,78,40.8936818,-74.0429332,1,0.369
+Cafe Colonial Restaurant,breakfast,food,4.0,1693,40.8526076,-73.8673579,2,0.174
+Otra Casita Restaurant & Bakery,breakfast,food,3.9,513,40.7320142,-74.1387576,2,0.177
+EL SALVADOREÑO CAFE RESTAURANT LLC,breakfast,food,3.9,125,40.7222874,-74.1714289,1,0.778
+Rosita's Restaurant Bakery,breakfast,food,3.6,47,40.754183,-74.170975,0,0.583
+El Nuevo Caribe Restaurant,meal,food,5.0,1,40.6978979,-73.9251819,0,0.746
+Fava Restaurant,meal,food,5.0,37,40.6127565,-74.1305873,2,0.684
+Picazo's Pizza & Restaurant Place Corp,meal,food,5.0,8,40.6574336,-74.0040073,0,0.529
+Blue Corn Restaurant,meal,food,5.0,43,40.6165779,-73.9930462,2,0.878
+Lori Tavola Calda Restaurant & Catering,meal,food,5.0,8,40.8108555,-74.149847,0,0.403
+Pakshala Restaurant & Grill,meal,food,5.0,151,40.7429826,-73.8834453,2,0.542
+Lokanta Turkish Restaurant,meal,food,4.9,75,40.6233791,-74.0253646,2,0.764
+Noula Restaurant,meal,food,4.9,138,40.651369,-73.9585179,2,0.595
+Lezzet Restaurant,meal,food,4.9,170,40.8960529,-74.1604719,0,0.789
+Tadim Restaurant,meal,food,4.9,243,40.8951341,-74.1595259,2,0.562
+El Rio Nilo Restaurant,meal,food,4.9,128,40.8990816,-74.0563352,2,0.664
+El Alazan Bar Restaurant,meal,food,4.9,154,40.8861686,-74.0414361,2,0.137
+Restaurant Relax,meal,food,4.8,166,40.7247943,-73.9471566,1,0.282
+Aragvi,meal,food,4.8,492,40.7512954,-73.972218,2,0.332
+Santino’s Gourmet Deli And Restaurant,meal,food,4.8,53,40.6310383,-74.1031427,1,0.164
+Istanbul Grill House Turkish Restaurant,meal,food,4.8,117,40.8944206,-74.1594443,2,0.286
+Latinos Restaurant Bar,meal,food,4.8,8,40.6400404,-74.1309924,0,0.181
+Anatolia Restaurant,meal,food,4.8,202,40.8933022,-74.1580248,1,0.322
+Konoz Restaurant,meal,food,4.8,224,40.736385,-74.1707317,2,0.609
+Patio Restaurant,meal,food,4.8,26,40.7704847,-74.0235089,0,0.392
+Sabor Y Punto Colombian Restaurant,meal,food,4.8,399,40.7939494,-74.0127946,2,0.396
+YKA Vibes Restaurant Bar and Grill,meal,food,4.8,39,40.660947,-73.9533178,2,0.268
+Guatemala Restaurant,meal,food,4.8,14,40.7550168,-74.17271,0,0.314
+Sol Azteca Mexican Restaurant,meal,food,4.8,310,40.7523596,-74.1573217,2,0.849
+Aldys Restaurant,meal,food,4.8,85,40.759136,-74.0437191,0,0.618
+Tequila Restaurant,meal,food,4.8,25,40.6229339,-74.0250892,2,0.587
+Sublime Restaurant,meal,food,4.7,14,40.8404284,-73.9980184,0,0.237
+უბანი,meal,food,4.7,518,40.625346,-74.029966,2,0.683
+La Bottiglia Italian Restaurant,meal,food,4.7,110,40.6340999,-74.1356677,2,0.231
+BV Tuscany Restaurant,meal,food,4.7,271,40.888031,-74.019162,2,0.404
+Chicos Pizza and Restaurant,meal,food,4.7,18,40.7909525,-74.0594537,1,0.892
+Chito Gvrito,meal,food,4.7,469,40.7347628,-73.9858605,2,0.612
+Marani Restaurant,meal,food,4.7,918,40.7311972,-73.8597806,2,0.546
+Darna Falafel,meal,food,4.7,365,40.6870485,-73.9937984,1,0.648
+Hunkar Restaurant,meal,food,4.7,685,40.8363079,-74.0920825,2,0.774
+Elizabeth Restaurant,meal,food,4.7,68,40.7164957,-74.0780774,0,0.721
+Aroma & Sabor Restaurant,meal,food,4.7,106,40.7593287,-74.1884096,0,0.283
+Holland Bay Restaurant,meal,food,4.7,126,40.6379451,-74.0792012,1,0.126
+Oporto Restaurant,meal,food,4.7,30,40.7322309,-74.1408511,2,0.352
+Master Kitchen Restaurant,meal,food,4.7,24,40.8621686,-74.1141547,0,0.314
+New Dinette Restaurant,meal,food,4.7,40,40.6367046,-74.1341885,0,0.269
+Al-Basha Restaurant Dine-In Only,meal,food,4.7,1943,40.8920051,-74.1424324,2,0.854
+El Delicioso Mexican Restaurant,meal,food,4.7,36,40.7530282,-74.0399038,1,0.801
+Yocateo Restaurant,meal,food,4.7,22,40.7212557,-74.1711807,0,0.352
+Me & Tommy's Restaurant & Bar,meal,food,4.7,350,40.7943949,-74.148635,2,0.624
+Aruba Lounge & restaurant,meal,food,4.7,49,40.9064084,-74.1537001,0,0.417
+GP's Restaurant,meal,food,4.7,298,40.7911825,-74.0017622,2,0.832
+Pampangueña Restaurant,meal,food,4.7,30,40.720082,-74.0822251,0,0.467
+El Mirador Restaurant,meal,food,4.7,247,40.6487382,-74.1868535,1,0.312
+La Fortuna Mexican Restaurant,meal,food,4.7,51,40.640462,-74.1312001,2,0.297
+El Sazon Mexican Restaurant,meal,food,4.7,59,40.862508,-74.1353279,2,0.549
+Mi Guatemala Restaurant,meal,food,4.7,27,40.7831384,-74.020407,0,0.31
+New Asha Sri Lanka Restaurant,meal,food,4.7,348,40.6341992,-74.085324,1,0.568
+Cavalino's,meal,food,4.7,228,40.7912841,-74.004055,2,0.818
+El Patron Seafood & Restaurant,meal,food,4.7,23,40.861408,-74.1322526,0,0.42
+Jacare Do Brasil Restaurant,meal,food,4.7,67,40.653781,-74.1821582,2,0.275
+Pattanian Thai Restaurant,meal,food,4.7,146,40.710158,-73.899559,2,0.898
+15 Fox Place,meal,food,4.7,187,40.7337688,-74.0725027,0,0.508
+Q-BA Restaurant & Lounge,meal,food,4.7,118,40.8434926,-74.1299852,2,0.173
+The Firehouse Family Restaurant & Bar,meal,food,4.6,549,40.8850123,-74.1092393,1,0.138
+Joe's Restaurant,meal,food,4.6,812,40.7074372,-73.9032313,2,0.188
+Colonie,meal,food,4.6,872,40.6908464,-73.9958422,3,0.602
+Panini Grill,meal,food,4.6,1301,40.6300851,-74.1081218,2,0.734
+Bareli's Restaurant and Bar,meal,food,4.6,561,40.791255,-74.0549377,3,0.438
+Salinas Restaurant,meal,food,4.6,1132,40.7436822,-74.0030697,3,0.151
+La Casona SalvyCub Restaurant,meal,food,4.6,174,40.7751044,-74.0262712,0,0.405
+O'Hara's Restaurant and Pub,meal,food,4.6,4660,40.7095008,-74.0126642,2,0.897
+Viva Mexico Restaurant,meal,food,4.6,166,40.6115017,-74.0101027,2,0.523
+The Franklin Bar & Restaurant,meal,food,4.6,162,40.7928932,-74.0625768,2,0.877
+Maria's Restaurant,meal,food,4.6,68,40.8619485,-74.1160959,0,0.789
+El Patron,meal,food,4.6,187,40.6992524,-74.0951743,1,0.109
+Chama Mama Chelsea,meal,food,4.6,1810,40.7384413,-73.9988997,2,0.677
+Tony Da Caneca,meal,food,4.6,490,40.7210077,-74.1560845,2,0.645
+The Simpson Restaurant and Bar,meal,food,4.6,2869,40.6832352,-73.9736167,2,0.53
+Wall Street Grill,meal,food,4.6,1028,40.7049382,-74.0085917,3,0.313
+El Tina Riverdale Restaurant,meal,food,4.6,282,40.8808915,-73.9088142,0,0.613
+არგო,meal,food,4.6,412,40.6088299,-73.9618304,2,0.189
+Kitchen Grill,meal,food,4.6,197,40.6828375,-73.9644609,2,0.448
+Chadwick's,meal,food,4.6,771,40.6215901,-74.0320454,2,0.463
+Gottlieb's Restaurant,meal,food,4.6,994,40.7077159,-73.961362,2,0.863
+Veselka,meal,food,4.6,6706,40.7290155,-73.9871139,2,0.801
+I Love Paraguay Restaurant,meal,food,4.6,1154,40.7409452,-73.9214274,2,0.311
+Ferdinando's Focacceria,meal,food,4.6,469,40.6842674,-74.001826,2,0.5
+Sawadeja Thai Restaurant,meal,food,4.6,375,40.8457843,-74.1607062,2,0.243
+La Bella Vita restaurant,meal,food,4.6,2118,40.719798,-73.997406,2,0.83
+LILLI RESTAURANT,meal,food,4.6,123,40.6396379,-73.9293459,0,0.796
+Manhatta,meal,food,4.6,1871,40.7079974,-74.0088826,0,0.339
+Marc Forgione,meal,food,4.6,620,40.7164938,-74.0096073,3,0.611
+Portugalia Bar & Restaurant,meal,food,4.6,588,40.728895,-74.1517927,0,0.587
+Fat Bastard and Son's Restaurant,meal,food,4.6,108,40.856371,-74.048476,2,0.222
+Kofte Piyaz,meal,food,4.6,255,40.6513824,-74.0034576,1,0.71
+FARIDA - Central Asian Cuisine & Grill,meal,food,4.6,645,40.7071242,-74.0083922,2,0.532
+Lola Restaurant,meal,food,4.6,36,40.6469968,-74.1900405,2,0.723
+Ramonitas Restaurant,meal,food,4.6,47,40.7034721,-73.9411468,2,0.524
+Tony's Pizza,meal,food,4.6,1429,40.6992231,-73.9188171,2,0.1
+Ho Ho Restaurant,meal,food,4.6,242,40.8336792,-74.0972351,2,0.359
+Aleli Mexican Restaurant,meal,food,4.6,147,40.6291749,-74.0288935,1,0.116
+King Solomon Palace Glatt Kosher Restaurant,meal,food,4.6,417,40.6138077,-73.9627709,2,0.843
+Gelone,meal,food,4.6,593,40.8010268,-74.1238354,2,0.803
+Denino’s Pizzeria & Tavern,meal,food,4.6,2512,40.6302068,-74.1402479,2,0.765
+Margon,meal,food,4.6,1121,40.7579064,-73.9839619,1,0.346
+The Modern,meal,food,4.6,2124,40.761081,-73.976753,4,0.146
+Delia's Lounge & Restaurant,meal,food,4.6,346,40.6188425,-74.0332942,2,0.802
+Mauricio’s Restaurant,meal,food,4.6,111,40.6954306,-74.0911098,0,0.858
+Daily Provisions - West Village,meal,food,4.6,184,40.7292206,-74.0037316,2,0.169
+"""El Macho"" Taquería & Restaurant",meal,food,4.6,302,40.7467498,-74.1559633,2,0.489
+Twist,meal,food,4.6,306,40.6522977,-74.0103947,3,0.155
+Laico's,meal,food,4.6,688,40.7032457,-74.0950441,2,0.708
+"BUNSIKNARA PLUS | Korean Restaurant in Little Ferry, NJ",meal,food,4.6,301,40.8551179,-74.0343587,2,0.713
+Lakruwana Restaurant,meal,food,4.6,860,40.6257501,-74.0753052,2,0.203
+Trattoria Pesce Pasta,meal,food,4.6,470,40.731175,-74.0031365,2,0.48
+Cedric's at The Shed,meal,food,4.6,100,40.7531901,-74.0025158,0,0.54
+CC'S Jamaican Restaurant,meal,food,4.6,99,40.6345708,-73.9499281,1,0.312
+Family Meal at Blue Hill,meal,food,4.6,1143,40.7320465,-73.9996685,4,0.798
+Mexican Cantina Restaurant & Bar,meal,food,4.5,257,40.6129411,-74.1216104,2,0.439
+POLONICA RESTAURANT,meal,food,4.5,227,40.6254807,-74.029996,2,0.269
+Oceana,meal,food,4.5,1232,40.7597641,-73.9823074,4,0.531
+Family c restaurant,meal,food,4.5,101,40.7553584,-74.1558624,0,0.684
+Junction Seafood Restaurant / Fast & Fresh Comida Típica,meal,food,4.5,97,40.7534246,-73.8720155,2,0.261
+Priory Restaurant,meal,food,4.5,184,40.7430731,-74.1861025,0,0.349
+CZEN Restaurant,meal,food,4.5,860,40.6323259,-73.9336629,2,0.896
+Gotham Restaurant,meal,food,4.5,1334,40.734199,-73.9936942,4,0.62
+Spanish Sangria,meal,food,4.5,447,40.7239227,-74.1453628,2,0.45
+Thalassa Restaurant,meal,food,4.5,428,40.719221,-74.009549,3,0.514
+Chez Moi,meal,food,4.5,603,40.690753,-73.995638,2,0.197
+ilili Restaurant,meal,food,4.5,3411,40.7443583,-73.9877361,3,0.28
+La Kausa Restaurant,meal,food,4.5,620,40.8014036,-74.0071671,2,0.37
+Crown Shy,meal,food,4.5,1183,40.7065047,-74.0077715,3,0.571
+Pasta Louise Restaurant,meal,food,4.5,393,40.6642062,-73.9807532,2,0.284
+Beso,meal,food,4.5,1463,40.6402341,-74.0758332,2,0.276
+Rossini's,meal,food,4.5,567,40.7492299,-73.9789166,3,0.157
+Leo's Café & El Guame Restaurant,meal,food,4.5,236,40.7709063,-74.1626559,1,0.605
+Honey Badger | Fine Dining Restaurant,meal,food,4.5,168,40.6582688,-73.9599751,0,0.283
+Luciano's San Vito Restaurant,meal,food,4.5,537,40.6609116,-74.1206597,2,0.824
+Segovia Restaurant,meal,food,4.5,2173,40.8400487,-74.0486246,2,0.788
+Dock Asian Eatery,meal,food,4.5,575,40.7062148,-73.9228243,2,0.157
+Deja Vu Restaurant & Bar,meal,food,4.5,444,40.864111,-74.103811,2,0.29
+Fiorentini Restaurant,meal,food,4.5,273,40.827184,-74.1049405,0,0.635
+El Tina Harlem Restaurant,meal,food,4.5,973,40.8139344,-73.9565123,1,0.271
+Yemen Café,meal,food,4.5,2932,40.6898526,-73.9936946,2,0.206
+La Bohème Restaurant,meal,food,4.5,222,40.7406897,-74.0345202,0,0.848
+Las Chelitas,meal,food,4.5,177,40.6213263,-74.0067324,2,0.557
+Lahore Restaurant and Catering,meal,food,4.5,1616,40.7897093,-74.0574795,2,0.478
+Joseph's Restaurant,meal,food,4.5,287,40.7048499,-74.0095927,3,0.728
+El Piloncito Restaurant & Multiservices,meal,food,4.5,51,40.880517,-74.0531913,2,0.746
+Leña y Carbón Restaurant & Bar,meal,food,4.5,247,40.7437634,-74.1552805,2,0.252
+ZAZA,meal,food,4.5,946,40.7084781,-74.013525,2,0.178
+Myrna Peruvian Restaurant,meal,food,4.5,229,40.7982535,-74.1265003,2,0.445
+Bella Luce Restaurant and Bar,meal,food,4.5,454,40.8236345,-74.1555069,3,0.439
+Morelos Restaurant,meal,food,4.5,19,40.8659925,-74.1161429,0,0.474
+Pazza Luna Restaurant & Pizzeria,meal,food,4.5,290,40.8759556,-74.1058541,1,0.683
+Las Mexicanitas de la 37,meal,food,4.5,207,40.774714,-74.0271503,2,0.639
+Marta,meal,food,4.5,1892,40.7444764,-73.9845825,2,0.887
+Mykonos Restaurant,meal,food,4.5,244,40.794383,-74.12836,2,0.179
+The Bar Room at The Modern,meal,food,4.5,169,40.7609475,-73.9768318,0,0.422
+Teddy’s Place,meal,food,4.5,445,40.6658932,-74.1171128,1,0.371
+El Rincon Mexicano Restaurant,meal,food,4.5,243,40.7567976,-74.1543425,0,0.789
+Little Poland,meal,food,4.5,893,40.7311599,-73.9855329,1,0.299
+Tutt Heights,meal,food,4.5,389,40.700213,-73.993316,1,0.252
+Henry's End,meal,food,4.5,505,40.6987126,-73.9926451,3,0.459
+Delicias Restaurant,meal,food,4.5,128,40.7821307,-74.0161616,2,0.438
+Souzafit Restaurant Hoboken,meal,food,4.5,109,40.7427533,-74.0290139,1,0.323
+Campino Restaurant,meal,food,4.5,774,40.7203816,-74.1527097,2,0.3
+O'Imperial Bar & Restaurant,meal,food,4.5,234,40.7569451,-74.1536229,2,0.839
+El Sabor Restaurant GM,meal,food,4.5,60,40.8558746,-74.1365146,0,0.455
+Avila’s Taqueria & Restaurant,meal,food,4.5,91,40.7904833,-74.0052837,0,0.789
+Amanda's,meal,food,4.5,682,40.7476512,-74.0281186,3,0.54
+Dairy Palace,meal,food,4.5,351,40.611992,-74.1369568,2,0.14
+Pita Bowl- Restaurant,meal,food,4.5,163,40.8118702,-74.1446742,2,0.899
+Upside Craft Burger,meal,food,4.5,1091,40.6361688,-73.9906403,2,0.769
+PortuCale Restaurant & Bar,meal,food,4.5,1022,40.72857,-74.165474,2,0.875
+SAINT RESTAURANT BAR & SPEAKEASY,meal,food,4.5,647,40.7286979,-73.9872499,3,0.841
+Lugo's Restaurant & Lounge,meal,food,4.5,443,40.696432,-73.8999544,2,0.779
+La Reggia,meal,food,4.5,363,40.7972888,-74.0635177,2,0.233
+Clifton Thai Restaurant,meal,food,4.5,642,40.8759589,-74.1239998,1,0.489
+First Oasis Restaurant,meal,food,4.5,160,40.6180065,-74.0305975,2,0.271
+Eleni’s,meal,food,4.5,391,40.7366,-73.9850687,4,0.421
+The Green Province Restaurant,meal,food,4.5,112,40.6663455,-73.992416,2,0.147
+Golden Grill Restaurant,meal,food,4.5,289,40.9009611,-74.0052556,1,0.403
+"Chew The Fat: Bar, Lounge, and Grill",meal,food,4.5,65,40.6732902,-73.7911987,2,0.888
+Ocho Rios Seafood Restaurant & Lounge,meal,food,4.5,22,40.6256603,-73.9404253,0,0.312
+Fulton Food Court,meal,food,4.5,73,40.6805966,-73.953942,0,0.727
+Brasil & Brazil Restaurant,meal,food,4.5,111,40.814142,-73.9975912,1,0.464
+La Ilusion Cuban Restaurant,meal,food,4.5,56,40.7856044,-74.0205218,0,0.438
+Guayas Cevicheria Restaurant,meal,food,4.5,203,40.773652,-74.1847605,1,0.866
+Le Coucou,meal,food,4.5,1576,40.7191167,-74.0001861,4,0.896
+Mompou Tapas Bar & Restaurant,meal,food,4.4,1136,40.7313552,-74.1620451,2,0.545
+Bravo Restaurant,meal,food,4.4,61,40.7583094,-74.0383631,2,0.675
+Krakus Restaurant,meal,food,4.4,262,40.8547583,-74.1086611,1,0.224
+Ukrainian East Village Restaurant,meal,food,4.4,694,40.7288915,-73.9870955,2,0.337
+La Guayaca Restaurant,meal,food,4.4,651,40.7300213,-74.1592675,2,0.875
+La Loteria Restaurant,meal,food,4.4,59,40.8691539,-74.1210913,1,0.563
+Venus Bar and Restaurant,meal,food,4.4,1545,40.8653004,-74.1286943,2,0.534
+Joe & Pat's Pizzeria & Restaurant,meal,food,4.4,1180,40.612941,-74.122097,2,0.698
+Guantanamera,meal,food,4.4,2690,40.7658904,-73.9838214,2,0.146
+Schilling Restaurant & Bar,meal,food,4.4,498,40.7085845,-74.0140166,3,0.567
+Paisano's,meal,food,4.4,1046,40.8267839,-74.1060853,2,0.502
+Los Amigos Restaurant,meal,food,4.4,198,40.8482132,-73.8892747,1,0.782
+Mi Pueblito,meal,food,4.4,602,40.7650079,-74.1477812,1,0.226
+El Imperial Restaurant,meal,food,4.4,384,40.766432,-74.1808065,2,0.869
