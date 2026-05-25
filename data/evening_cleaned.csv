@@ -1,0 +1,31 @@
+name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score
+Broadway Theatre District,evening,theater,4.7,62000,40.7590,-73.9845,4,0.95
+Minskoff Theatre,evening,theater,4.7,9800,40.7576,-73.9857,4,0.90
+Richard Rodgers Theatre,evening,theater,4.8,7800,40.7590,-73.9867,4,0.92
+Gershwin Theatre,evening,theater,4.7,9200,40.7623,-73.9852,4,0.89
+Radio City Music Hall,evening,theater,4.7,26000,40.7600,-73.9800,3,0.88
+Lincoln Center for the Performing Arts,evening,theater,4.8,19000,40.7725,-73.9835,3,0.87
+Beacon Theatre,evening,theater,4.7,7600,40.7805,-73.9810,3,0.80
+Comedy Cellar,evening,comedy,4.7,7200,40.7300,-74.0006,2,0.86
+Gotham Comedy Club,evening,comedy,4.5,3100,40.7459,-73.9980,2,0.73
+The Stand NYC,evening,comedy,4.6,2700,40.7382,-73.9824,2,0.72
+New York Comedy Club,evening,comedy,4.5,2500,40.7447,-73.9778,2,0.70
+Blue Note Jazz Club,evening,music,4.5,3900,40.7308,-74.0007,3,0.82
+Village Vanguard,evening,music,4.8,2200,40.7360,-74.0016,3,0.81
+Birdland Jazz Club,evening,music,4.6,4200,40.7591,-73.9898,3,0.80
+Rockwood Music Hall,evening,music,4.5,1900,40.7221,-73.9886,2,0.69
+Bowery Ballroom,evening,music,4.6,2100,40.7204,-73.9932,2,0.70
+Brooklyn Bowl,evening,music,4.3,3200,40.7219,-73.9575,2,0.68
+Apollo Theater,evening,music,4.6,5200,40.8100,-73.9500,2,0.75
+Top of the Rock,evening,viewpoint,4.7,90000,40.7591,-73.9795,3,0.93
+Empire State Building Observatory,evening,viewpoint,4.7,112000,40.7484,-73.9857,3,0.94
+One World Observatory,evening,viewpoint,4.7,61000,40.7130,-74.0132,3,0.92
+Edge NYC,evening,viewpoint,4.6,28000,40.7541,-74.0008,3,0.88
+SUMMIT One Vanderbilt,evening,viewpoint,4.6,24000,40.7527,-73.9787,3,0.89
+Brooklyn Heights Promenade,evening,evening_walk,4.8,12000,40.6983,-73.9967,0,0.78
+DUMBO Waterfront,evening,evening_walk,4.7,18000,40.7033,-73.9903,0,0.80
+Hudson River Park Pier 45,evening,evening_walk,4.7,6200,40.7338,-74.0111,0,0.67
+The High Line at Sunset,evening,evening_walk,4.7,63000,40.7480,-74.0048,0,0.82
+Little Island Evening Walk,evening,evening_walk,4.6,9000,40.7420,-74.0105,0,0.71
+Times Square Evening Lights,evening,evening_walk,4.7,230000,40.7580,-73.9855,0,0.86
+Roosevelt Island Tramway,evening,viewpoint,4.5,6800,40.7614,-73.9642,1,0.66
