@@ -1,5 +1,5 @@
 from data_loader import load_places
-from distance import trip_total_distance
+from distance import trip_day_distance, trip_total_distance
 from ga_optimizer import optimize_trip
 from visualization import plot_fitness_progress
 
@@ -45,6 +45,8 @@ def main() -> None:
     print("\nTrip Summary")
     print("-" * 40)
     print(f"Total distance: {total_distance:.2f} km")
+    for day_number, day_plan in enumerate(trip, start=1):
+        print(f"Day {day_number} distance: {trip_day_distance(day_plan):.2f} km")
     print(f"Best fitness: {best_fitness:.2f}")
 
     plot_fitness_progress(fitness_history)

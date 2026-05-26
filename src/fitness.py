@@ -1,4 +1,4 @@
-from distance import get_place, haversine_distance, trip_total_distance
+from distance import get_place, haversine_distance, trip_day_distance
 
 
 CATEGORY_WEIGHTS = {
@@ -14,9 +14,9 @@ CATEGORY_WEIGHTS = {
 }
 
 INTEREST_BONUS = 2.0
-DISTANCE_PENALTY_PER_KM = 0.12
-LARGE_JUMP_KM = 7.0
-LARGE_JUMP_PENALTY_PER_KM = 0.8
+DISTANCE_PENALTY_PER_KM = 1.2
+COMPACT_DAY_BONUS = 8.0
+SPREAD_DAY_PENALTY_PER_KM = 3.0
 DUPLICATE_PLACE_PENALTY = 15.0
 
 
@@ -50,7 +50,7 @@ def duplicate_penalty(trip: list[list[dict]]) -> float:
     return duplicate_count * DUPLICATE_PLACE_PENALTY
 
 
-def large_jump_penalty(trip: list[list[dict]]) -> float:
+def big_jump_penalty(trip: list[list[dict]]) -> float:
     penalty = 0.0
 
     for day in trip:
@@ -65,10 +65,63 @@ def large_jump_penalty(trip: list[list[dict]]) -> float:
                 next_place["longitude"],
             )
 
-            if distance > LARGE_JUMP_KM:
-                penalty += (distance - LARGE_JUMP_KM) * LARGE_JUMP_PENALTY_PER_KM
+            if distance > 15:
+                penalty += 140 + (distance - 15) * 15.0
+            elif distance > 10:
+                penalty += 60 + (distance - 10) * 8.0
+            elif distance > 5:
+                penalty += 20 + (distance - 5) * 4.0
 
     return penalty
+
+
+def daily_distance_penalty(trip: list[list[dict]]) -> float:
+    penalty = 0.0
+
+    for day in trip:
+        distance = trip_day_distance(day)
+
+        if distance > 35:
+            penalty += 120 + (distance - 35) * 8.0
+        elif distance > 25:
+            penalty += 50 + (distance - 25) * 5.0
+        elif distance > 15:
+            penalty += 15 + (distance - 15) * 2.5
+
+    return penalty
+
+
+def day_compactness_score(day: list[dict]) -> float:
+    places = [get_place(item) for item in day]
+
+    if not places:
+        return 0.0
+
+    center_latitude = sum(place["latitude"] for place in places) / len(places)
+    center_longitude = sum(place["longitude"] for place in places) / len(places)
+
+    distances_from_center = [
+        haversine_distance(
+            center_latitude,
+            center_longitude,
+            place["latitude"],
+            place["longitude"],
+        )
+        for place in places
+    ]
+    average_spread = sum(distances_from_center) / len(distances_from_center)
+
+    if average_spread <= 2:
+        return COMPACT_DAY_BONUS
+
+    if average_spread <= 4:
+        return COMPACT_DAY_BONUS / 2
+
+    return -(average_spread - 4) * SPREAD_DAY_PENALTY_PER_KM
+
+
+def compactness_score(trip: list[list[dict]]) -> float:
+    return sum(day_compactness_score(day) for day in trip)
 
 
 def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]) -> float:
@@ -80,9 +133,11 @@ def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]
             place = get_place(item)
             score += place_score(place, interests)
 
-    total_distance = trip_total_distance(trip)
-    score -= total_distance * DISTANCE_PENALTY_PER_KM
-    score -= large_jump_penalty(trip)
+    daily_distance = sum(trip_day_distance(day) for day in trip)
+    score -= daily_distance * DISTANCE_PENALTY_PER_KM
+    score -= daily_distance_penalty(trip)
+    score -= big_jump_penalty(trip)
     score -= duplicate_penalty(trip)
+    score += compactness_score(trip)
 
     return score
