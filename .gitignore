@@ -33,3 +33,6 @@ reports/
 # Saved ML artifacts
 models/*
 !models/.gitkeep
+
+output/
+*.png
