@@ -14,9 +14,12 @@ CATEGORY_WEIGHTS = {
 }
 
 INTEREST_BONUS = 2.0
-DISTANCE_PENALTY_PER_KM = 1.2
-COMPACT_DAY_BONUS = 8.0
-SPREAD_DAY_PENALTY_PER_KM = 3.0
+INTEREST_COVERAGE_BONUS = 2.0
+INTEREST_MISSING_PENALTY = 10.0
+SECOND_INTEREST_MATCH_BONUS = 0.0
+DISTANCE_PENALTY_PER_KM = 0.35
+COMPACT_DAY_BONUS = 3.0
+SPREAD_DAY_PENALTY_PER_KM = 0.4
 DUPLICATE_PLACE_PENALTY = 15.0
 
 
@@ -66,11 +69,11 @@ def big_jump_penalty(trip: list[list[dict]]) -> float:
             )
 
             if distance > 15:
-                penalty += 140 + (distance - 15) * 15.0
+                penalty += 18 + (distance - 15) * 2.0
             elif distance > 10:
-                penalty += 60 + (distance - 10) * 8.0
+                penalty += 8 + (distance - 10) * 1.2
             elif distance > 5:
-                penalty += 20 + (distance - 5) * 4.0
+                penalty += 2 + (distance - 5) * 0.5
 
     return penalty
 
@@ -81,12 +84,10 @@ def daily_distance_penalty(trip: list[list[dict]]) -> float:
     for day in trip:
         distance = trip_day_distance(day)
 
-        if distance > 35:
-            penalty += 120 + (distance - 35) * 8.0
-        elif distance > 25:
-            penalty += 50 + (distance - 25) * 5.0
-        elif distance > 15:
-            penalty += 15 + (distance - 15) * 2.5
+        if distance > 45:
+            penalty += 35 + (distance - 45) * 2.0
+        elif distance > 30:
+            penalty += 12 + (distance - 30) * 1.0
 
     return penalty
 
@@ -111,17 +112,42 @@ def day_compactness_score(day: list[dict]) -> float:
     ]
     average_spread = sum(distances_from_center) / len(distances_from_center)
 
-    if average_spread <= 2:
+    if average_spread <= 3:
         return COMPACT_DAY_BONUS
 
-    if average_spread <= 4:
+    if average_spread <= 6:
         return COMPACT_DAY_BONUS / 2
 
-    return -(average_spread - 4) * SPREAD_DAY_PENALTY_PER_KM
+    return -(average_spread - 6) * SPREAD_DAY_PENALTY_PER_KM
 
 
 def compactness_score(trip: list[list[dict]]) -> float:
     return sum(day_compactness_score(day) for day in trip)
+
+
+def interest_coverage_score(trip: list[list[dict]], selected_interests: set[str]) -> float:
+    interest_counts = {interest: 0 for interest in selected_interests}
+
+    for day in trip:
+        for item in day:
+            place = get_place(item)
+            category = str(place.get("category", "")).lower()
+
+            if category in interest_counts:
+                interest_counts[category] += 1
+
+    score = 0.0
+
+    for count in interest_counts.values():
+        if count == 0:
+            score -= INTEREST_MISSING_PENALTY
+        else:
+            score += INTEREST_COVERAGE_BONUS
+
+            if count >= 2:
+                score += SECOND_INTEREST_MATCH_BONUS
+
+    return score
 
 
 def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]) -> float:
@@ -139,5 +165,6 @@ def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]
     score -= big_jump_penalty(trip)
     score -= duplicate_penalty(trip)
     score += compactness_score(trip)
+    score += interest_coverage_score(trip, interests)
 
     return score
