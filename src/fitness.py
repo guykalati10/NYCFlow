@@ -17,6 +17,8 @@ INTEREST_BONUS = 2.0
 INTEREST_COVERAGE_BONUS = 2.0
 INTEREST_MISSING_PENALTY = 10.0
 SECOND_INTEREST_MATCH_BONUS = 0.0
+ICONIC_BONUS = 2.0
+ICONIC_INTEREST_SYNERGY_BONUS = 2.0
 DISTANCE_PENALTY_PER_KM = 0.35
 COMPACT_DAY_BONUS = 3.0
 SPREAD_DAY_PENALTY_PER_KM = 0.4
@@ -25,13 +27,20 @@ DUPLICATE_PLACE_PENALTY = 15.0
 
 def place_score(place: dict, selected_interests: set[str]) -> float:
     category = str(place.get("category", "")).lower()
+    importance = str(place.get("importance", "regular")).lower()
     rating = float(place.get("rating", 0))
     category_weight = CATEGORY_WEIGHTS.get(category, 1.0)
 
     score = rating * category_weight
 
+    if importance == "iconic":
+        score += ICONIC_BONUS
+
     if category in selected_interests:
         score += INTEREST_BONUS
+
+        if importance == "iconic":
+            score += ICONIC_INTEREST_SYNERGY_BONUS
 
     return score
 

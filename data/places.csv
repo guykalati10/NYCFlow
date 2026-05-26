@@ -1,526 +1,525 @@
-name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score
-Museum of American Finance,activity,museum,4.4,100,40.706484588627994,-74.00912160394257,2,0.55
-O'Hara's Restaurant and Pub,meal,food,4.6,4660,40.7095008,-74.0126642,2,0.897
-SUMMIT One Vanderbilt,evening,viewpoint,4.6,24000,40.7527,-73.9787,3,0.89
-La Bohème Restaurant,meal,food,4.5,222,40.7406897,-74.0345202,0,0.848
-Victory Sweet Shop/Victory Garden Cafe,breakfast,food,4.5,372,40.7730857,-73.9054343,2,0.17
-Family c restaurant,meal,food,4.5,101,40.7553584,-74.1558624,0,0.684
-Audubon Terrace,activity,museum,4.4,100,40.83358228246046,-73.94654590494326,2,0.55
-Pita Bowl- Restaurant,meal,food,4.5,163,40.8118702,-74.1446742,2,0.899
-La Kausa Restaurant,meal,food,4.5,620,40.8014036,-74.0071671,2,0.37
-Thalassa Restaurant,meal,food,4.5,428,40.719221,-74.009549,3,0.514
-Detective William T. Gunn Playground,activity,park,4.78,283,40.73226352943696,-73.73172454492193,0,0.267
-BV Tuscany Restaurant,meal,food,4.7,271,40.888031,-74.019162,2,0.404
-Family Meal at Blue Hill,meal,food,4.6,1143,40.7320465,-73.9996685,4,0.798
-Maria Hernandez Park,activity,park,4.77,702,40.70324019473758,-73.92359250043185,0,0.352
-Gotham Restaurant,meal,food,4.5,1334,40.734199,-73.9936942,4,0.62
-Schilling Restaurant & Bar,meal,food,4.4,498,40.7085845,-74.0140166,3,0.567
-Luciano's San Vito Restaurant,meal,food,4.5,537,40.6609116,-74.1206597,2,0.824
-Queens Art Museum - Bulova Corporate Center,activity,museum,4.4,100,40.76460725545623,-73.89314845618621,2,0.55
-Santino’s Gourmet Deli And Restaurant,meal,food,4.8,53,40.6310383,-74.1031427,1,0.164
-Blue Note Jazz Club,evening,music,4.5,3900,40.7308,-74.0007,3,0.82
-Comedy Cellar,evening,comedy,4.7,7200,40.73,-74.0006,2,0.86
-Empire State Building Observatory,evening,viewpoint,4.7,112000,40.7484,-73.9857,3,0.94
-Discovery Times Square Exposition,activity,museum,4.4,100,40.757501085511855,-73.98731863959442,2,0.55
-Underbridge Dog Run,activity,park,4.78,686,40.7337770804636,-73.84518691153414,0,0.507
-El Alazan Bar Restaurant,meal,food,4.9,154,40.8861686,-74.0414361,2,0.137
-The Modern,meal,food,4.6,2124,40.761081,-73.976753,4,0.146
-Yemen Cafe,breakfast,food,4.5,1456,40.6305163,-74.0220856,2,0.438
-The Vessel,activity,attraction,4.3,32000,40.7538,-74.0022,0,0.74
-Noula Restaurant,meal,food,4.9,138,40.651369,-73.9585179,2,0.595
-King Solomon Palace Glatt Kosher Restaurant,meal,food,4.6,417,40.6138077,-73.9627709,2,0.843
-Empire State Building,activity,landmark,4.7,112000,40.7484,-73.9857,3,0.95
-"Cooper-Hewitt, National Design Museum",activity,museum,4.4,100,40.78432573993682,-73.95778161975461,2,0.55
-Joe's Restaurant,meal,food,4.6,812,40.7074372,-73.9032313,2,0.188
-Lezzet Restaurant,meal,food,4.9,170,40.8960529,-74.1604719,0,0.789
-Seguine Mansion,activity,museum,4.4,100,40.51521434364335,-74.19758929841912,2,0.55
-Long Island Mews,activity,park,4.78,473,40.7360836240311,-73.89002971325671,0,0.447
-New York Transit Museum,activity,museum,4.4,100,40.69052369812635,-73.9900259713183,2,0.55
-9/11 Memorial & Museum,activity,museum,4.8,72000,40.7115,-74.0134,3,0.94
-DUMBO Waterfront,evening,evening_walk,4.7,18000,40.7033,-73.9903,0,0.8
-Upside Craft Burger,meal,food,4.5,1091,40.6361688,-73.9906403,2,0.769
-Marta,meal,food,4.5,1892,40.7444764,-73.9845825,2,0.887
-The High Line at Sunset,evening,evening_walk,4.7,63000,40.748,-74.0048,0,0.82
-El Patron,meal,food,4.6,187,40.6992524,-74.0951743,1,0.109
-Q-BA Restaurant & Lounge,meal,food,4.7,118,40.8434926,-74.1299852,2,0.173
-Battery Park,activity,park,4.6,35000,40.7033,-74.017,0,0.79
-American Sephardi Federation / Sephardic House,activity,museum,4.4,100,40.73807723317813,-73.99388579658319,2,0.55
-Bareli's Restaurant and Bar,meal,food,4.6,561,40.791255,-74.0549377,3,0.438
-Fiorentini Restaurant,meal,food,4.5,273,40.827184,-74.1049405,0,0.635
-Sebas Restaurant and Bakery,breakfast,food,4.2,191,40.8559399,-74.024998,2,0.659
-Las Chelitas,meal,food,4.5,177,40.6213263,-74.0067324,2,0.557
-Sol Azteca Mexican Restaurant,meal,food,4.8,310,40.7523596,-74.1573217,2,0.849
-Hudson River Park Pier 45,evening,evening_walk,4.7,6200,40.7338,-74.0111,0,0.67
-Tudor Malls,activity,park,4.8,292,40.674082618189566,-73.85184655315145,0,0.305
-Hudson Yards,activity,attraction,4.5,27000,40.754,-74.0027,0,0.78
-P.S. 1 Contemporary Art Center,activity,museum,4.4,100,40.74583946863492,-73.94621241792795,2,0.55
-Frank Golden Park,activity,park,4.79,544,40.78485865246674,-73.83376025143342,0,0.552
-Segovia Restaurant,meal,food,4.5,2173,40.8400487,-74.0486246,2,0.788
-I Love Paraguay Restaurant,meal,food,4.6,1154,40.7409452,-73.9214274,2,0.311
-Delicias Restaurant,meal,food,4.5,128,40.7821307,-74.0161616,2,0.438
-Sandy Ground Historical Society,activity,museum,4.4,100,40.5409783547753,-74.21650281989129,2,0.55
-Morris-Jumel Ecological Education Garden,activity,park,4.77,254,40.83574217315421,-73.93912042539512,0,0.601
-Jacare Do Brasil Restaurant,meal,food,4.7,67,40.653781,-74.1821582,2,0.275
-Le Coucou,meal,food,4.5,1576,40.7191167,-74.0001861,4,0.896
-ilili Restaurant,meal,food,4.5,3411,40.7443583,-73.9877361,3,0.28
-Oporto Restaurant,meal,food,4.7,30,40.7322309,-74.1408511,2,0.352
-SoHo,activity,attraction,4.5,19000,40.7233,-74.003,0,0.76
-Tenement Museum,activity,museum,4.4,100,40.718687698398995,-73.98967904824913,2,0.55
-Broadway Theatre District,evening,theater,4.7,62000,40.759,-73.9845,4,0.95
-Istanbul Grill House Turkish Restaurant,meal,food,4.8,117,40.8944206,-74.1594443,2,0.286
-Delia's Lounge & Restaurant,meal,food,4.6,346,40.6188425,-74.0332942,2,0.802
-Hall Of Fame For Great Americans,activity,museum,4.4,100,40.85874716978858,-73.91397962918033,2,0.55
-Amanda's,meal,food,4.5,682,40.7476512,-74.0281186,3,0.54
-Birdland Jazz Club,evening,music,4.6,4200,40.7591,-73.9898,3,0.8
-Panini Grill,meal,food,4.6,1301,40.6300851,-74.1081218,2,0.734
-Project Roots,activity,park,4.78,620,40.702712533730434,-73.94799783466328,0,0.383
-SAINT RESTAURANT BAR & SPEAKEASY,meal,food,4.5,647,40.7286979,-73.9872499,3,0.841
-არგო,meal,food,4.6,412,40.6088299,-73.9618304,2,0.189
-Me & Tommy's Restaurant & Bar,meal,food,4.7,350,40.7943949,-74.148635,2,0.624
-Orchard Alley Garden,activity,park,4.78,248,40.721266907554494,-73.97842343528814,0,0.348
-Roma Coffee Bar Restaurant & Pizzeria,breakfast,food,4.7,987,40.8756134,-74.1385676,2,0.689
-Master Kitchen Restaurant,meal,food,4.7,24,40.8621686,-74.1141547,0,0.314
-Brooklyn Children's Museum,activity,museum,4.4,100,40.67450699609931,-73.94401601383748,2,0.55
-Paley Center For Media (formerly Museum Of Television & Radio),activity,museum,4.4,100,40.76057363859203,-73.9776016138105,2,0.55
-Morris-Jumel Mansion,activity,museum,4.4,100,40.834447679265466,-73.93857438792728,2,0.55
-The Jazz Museum in Harlem,activity,museum,4.4,100,40.80527638435791,-73.9380587417615,2,0.55
-Bartow-Pell Mansion,activity,museum,4.4,100,40.87177831678272,-73.80557949995756,2,0.55
-Brasil & Brazil Restaurant,meal,food,4.5,111,40.814142,-73.9975912,1,0.464
-Morgan Library and Museum,activity,museum,4.4,100,40.74929507249673,-73.98132148561602,2,0.55
-Bryant Park,activity,park,4.77,520,40.753420956654814,-73.98302992086975,0,0.483
-Honey Badger | Fine Dining Restaurant,meal,food,4.5,168,40.6582688,-73.9599751,0,0.283
-The Jewish Children's Museum,activity,museum,4.4,100,40.66891157732498,-73.94196177006319,2,0.55
-Cedar Tree Garden,activity,park,4.79,227,40.687811039151285,-73.95915769290302,0,0.288
-Evergreen Playground,activity,park,4.77,287,40.68596471009633,-73.91084472944337,0,0.599
-La Ilusion Cuban Restaurant,meal,food,4.5,56,40.7856044,-74.0205218,0,0.438
-Fulton Food Court,meal,food,4.5,73,40.6805966,-73.953942,0,0.727
-Andrews Grove,activity,park,4.77,643,40.743373957137315,-73.95477250507045,0,0.568
-Bronx Museum of the Arts (BXMA),activity,museum,4.4,100,40.83102977992849,-73.91975017724828,2,0.55
-Municipal Art Society,activity,museum,4.4,100,40.75824830530754,-73.97499987035063,2,0.55
-El Tina Riverdale Restaurant,meal,food,4.6,282,40.8808915,-73.9088142,0,0.613
-The Little Food Cafe,breakfast,food,4.4,654,40.6575153,-74.1300022,1,0.504
-Take Away & Cafe,breakfast,food,4.6,140,40.6347725,-74.0266518,1,0.814
-Valentino Pier,activity,park,4.78,711,40.678264612779195,-74.01885562254502,0,0.682
-Samuel Seabury Playground,activity,park,4.78,232,40.78533159303503,-73.95078765782611,0,0.49
-National September 11 Memorial & Museum at the World Trade Center,activity,museum,4.4,100,40.70965448747792,-74.01091566131102,2,0.55
-Theodore Roosevelt Birthplace,activity,museum,4.4,100,40.738642014511264,-73.98904085250442,2,0.55
-One World Trade Center,activity,landmark,4.7,61000,40.7127,-74.0134,3,0.93
-Times Square Evening Lights,evening,evening_walk,4.7,230000,40.758,-73.9855,0,0.86
-Markham Playground,activity,park,4.77,714,40.62332117508918,-74.14593279138387,0,0.359
-New York City Police Museum,activity,museum,4.4,100,40.70347829082743,-74.00811754401903,2,0.55
-Studio Museum in Harlem,activity,museum,4.4,100,40.808245476168075,-73.94772615470191,2,0.55
-Cafe Colonial Restaurant,breakfast,food,4.0,1693,40.8526076,-73.8673579,2,0.174
-Lakruwana Restaurant,meal,food,4.6,860,40.6257501,-74.0753052,2,0.203
-Jackie Robinson Museum,activity,museum,4.4,100,40.72335066225381,-74.00664185516354,2,0.55
-Jewish Museum,activity,museum,4.4,100,40.785402256425414,-73.95718705931057,2,0.55
-Americas Society,activity,museum,4.4,100,40.76882422895272,-73.96597045258356,2,0.55
-Flatiron Building,activity,landmark,4.6,18000,40.7411,-73.9897,0,0.8
-Conch Playground,activity,park,4.76,693,40.59625115821626,-73.78048497777117,0,0.447
-Brooklyn Bridge,activity,landmark,4.8,78000,40.7061,-73.9969,0,0.94
-Tottenville Shore Park,activity,park,4.78,531,40.5105765697526,-74.25343676350414,0,0.374
-Morelos Restaurant,meal,food,4.5,19,40.8659925,-74.1161429,0,0.474
-Cedric's at The Shed,meal,food,4.6,100,40.7531901,-74.0025158,0,0.54
-Ellis Island Museum,activity,museum,4.4,100,40.69820755330298,-74.04132161794243,2,0.55
-La Reggia,meal,food,4.5,363,40.7972888,-74.0635177,2,0.233
-Kofte Piyaz,meal,food,4.6,255,40.6513824,-74.0034576,1,0.71
-Bellevue South Park,activity,park,4.77,151,40.74011946451429,-73.97793046023932,0,0.674
-Queens Museum of Art,activity,museum,4.4,100,40.7458428647494,-73.8467627581779,2,0.55
-Pueblo Unido Garden,activity,park,4.79,522,40.79640378940426,-73.94712415609595,0,0.585
-Rossini's,meal,food,4.5,567,40.7492299,-73.9789166,3,0.157
-El Tina Harlem Restaurant,meal,food,4.5,973,40.8139344,-73.9565123,1,0.271
-Pampangueña Restaurant,meal,food,4.7,30,40.720082,-74.0822251,0,0.467
-Top of the Rock,evening,viewpoint,4.7,90000,40.7591,-73.9795,3,0.93
-Pazza Luna Restaurant & Pizzeria,meal,food,4.5,290,40.8759556,-74.1058541,1,0.683
-El Delicioso Mexican Restaurant,meal,food,4.7,36,40.7530282,-74.0399038,1,0.801
-Salinas Restaurant,meal,food,4.6,1132,40.7436822,-74.0030697,3,0.151
-Marani Restaurant,meal,food,4.7,918,40.7311972,-73.8597806,2,0.546
-Metropolitan Museum of Art (MET),activity,museum,4.4,100,40.77942354199044,-73.96345111145274,2,0.55
-Frank D. O'Connor Playground,activity,park,4.76,627,40.7444746342235,-73.88700418413727,0,0.271
-YIVO Institute for Jewish Research,activity,museum,4.4,100,40.73795994708654,-73.99379427245329,2,0.55
-Benninger Playground,activity,park,4.8,786,40.707050721220824,-73.8981846512136,0,0.439
-Denino’s Pizzeria & Tavern,meal,food,4.6,2512,40.6302068,-74.1402479,2,0.765
-El Museo del Barrio,activity,museum,4.4,100,40.793098920789426,-73.95136760111666,2,0.55
-Brooklyn Historical Society,activity,museum,4.4,100,40.694802974910445,-73.99240540393131,2,0.55
-Oceana,meal,food,4.5,1232,40.7597641,-73.9823074,4,0.531
-Alexander Hamilton U.S. Custom House,activity,museum,4.4,100,40.703816216918035,-74.01375579519738,2,0.55
-Montbellier Park,activity,park,4.76,581,40.675518240459546,-73.7563964509,0,0.647
-Terrace Restaurant & Bakery,breakfast,food,4.8,562,40.6742312,-73.9823146,2,0.32
-Cafe Milano Pizzeria and Restaurant,breakfast,food,4.2,358,40.6310462,-74.1029363,2,0.748
-Chez Moi,meal,food,4.5,603,40.690753,-73.995638,2,0.197
-National Academy Museum,activity,museum,4.4,100,40.78361316720407,-73.95849177369215,2,0.55
-GP's Restaurant,meal,food,4.7,298,40.7911825,-74.0017622,2,0.832
-Lincoln Center for the Performing Arts,evening,theater,4.8,19000,40.7725,-73.9835,3,0.87
-School of Visual Arts Museum,activity,museum,4.4,100,40.73875919099525,-73.98224232560065,2,0.55
-"Chew The Fat: Bar, Lounge, and Grill",meal,food,4.5,65,40.6732902,-73.7911987,2,0.888
-Mount Vernon Hotel Museum & Garden,activity,museum,4.4,100,40.76052578447419,-73.95971082928116,2,0.55
-Little Bay Park,activity,park,4.79,321,40.789211569623916,-73.78887208107056,0,0.663
-Earth Spirit Garden,activity,park,4.77,756,40.71257264768631,-73.95938818881002,0,0.325
-Aroma & Sabor Restaurant,meal,food,4.7,106,40.7593287,-74.1884096,0,0.283
-The Creative Little Garden,activity,park,4.79,370,40.724624166195866,-73.98259702566347,0,0.474
-Mauricio’s Restaurant,meal,food,4.6,111,40.6954306,-74.0911098,0,0.858
-Mexican Cantina Restaurant & Bar,meal,food,4.5,257,40.6129411,-74.1216104,2,0.439
-The Bar Room at The Modern,meal,food,4.5,169,40.7609475,-73.9768318,0,0.422
-TRUCE Garden,activity,park,4.8,433,40.80458653897291,-73.95302543979105,0,0.312
-Myrna Peruvian Restaurant,meal,food,4.5,229,40.7982535,-74.1265003,2,0.445
-Pasta Louise Restaurant,meal,food,4.5,393,40.6642062,-73.9807532,2,0.284
-Merchant's House Museum,activity,museum,4.4,100,40.72765741724545,-73.99234604790877,2,0.55
-Rockaway Beach Boardwalk,activity,park,4.78,349,40.58411670993501,-73.81368666885925,0,0.345
-Museum of American Illustration,activity,museum,4.4,100,40.76471562244387,-73.96690030997947,2,0.55
-Village Vanguard,evening,music,4.8,2200,40.736,-74.0016,3,0.81
-POLONICA RESTAURANT,meal,food,4.5,227,40.6254807,-74.029996,2,0.269
-Mosholu Parkway,activity,park,4.78,669,40.87600306593504,-73.88310620196408,0,0.365
-The Simpson Restaurant and Bar,meal,food,4.6,2869,40.6832352,-73.9736167,2,0.53
-La Loteria Restaurant,meal,food,4.4,59,40.8691539,-74.1210913,1,0.563
-Bayview Terrace Park,activity,park,4.77,751,40.5260891130506,-74.16421939472424,0,0.356
-Leña y Carbón Restaurant & Bar,meal,food,4.5,247,40.7437634,-74.1552805,2,0.252
-Sony Wonder Technology Lab,activity,museum,4.4,100,40.76147030101873,-73.9735078210536,2,0.55
-Istanbul Cafe and Restaurant,breakfast,food,4.3,1185,40.882406,-74.146421,2,0.571
-Newport Playground,activity,park,4.77,799,40.6608212513875,-73.90694753680671,0,0.442
-Antojos Colombianos Restaurant & Bakery,breakfast,food,4.2,513,40.747287,-74.1525308,2,0.745
-Margon,meal,food,4.6,1121,40.7579064,-73.9839619,1,0.346
-Dahesh Museum,activity,museum,4.4,100,40.76210697296256,-73.97304190142106,2,0.55
-New York Hall of Science,activity,museum,4.4,100,40.74714778785817,-73.85168679568561,2,0.55
-Times Square,activity,attraction,4.7,230000,40.758,-73.9855,0,0.96
-Underwood Park,activity,park,4.8,539,40.68851947582758,-73.96632788252225,0,0.463
-Nicholas Roerich Museum,activity,museum,4.4,100,40.802913999614184,-73.96902249723335,2,0.55
-Priory Restaurant,meal,food,4.5,184,40.7430731,-74.1861025,0,0.349
-Straus Park,activity,park,4.77,380,40.8017101514699,-73.96816248501204,0,0.279
-Stroud Playground,activity,park,4.76,788,40.674836322398576,-73.96198169151045,0,0.513
-The Museum at FIT,activity,museum,4.4,100,40.74700837582729,-73.99392966775832,2,0.55
-Paisano's,meal,food,4.4,1046,40.8267839,-74.1060853,2,0.502
-Los Amigos Restaurant,meal,food,4.4,198,40.8482132,-73.8892747,1,0.782
-Tutt Heights,meal,food,4.5,389,40.700213,-73.993316,1,0.252
-Victory Garden's Group,activity,park,4.79,380,40.68908733557931,-73.92763454393203,0,0.632
-Sarita's Restaurant & Bakery,breakfast,food,4.4,24,40.8129273,-74.0031578,0,0.62
-Tequila Restaurant,meal,food,4.8,25,40.6229339,-74.0250892,2,0.587
-Aruba Lounge & restaurant,meal,food,4.7,49,40.9064084,-74.1537001,0,0.417
-Brooklyn Museum,activity,museum,4.7,12000,40.6712,-73.9636,2,0.74
-Tadim Restaurant,meal,food,4.9,243,40.8951341,-74.1595259,2,0.562
-Krakus Restaurant,meal,food,4.4,262,40.8547583,-74.1086611,1,0.224
-Bay Breeze Park,activity,park,4.78,189,40.590701012153716,-73.81418439679332,0,0.242
-Jacques Marchais Center Museum of Tibetan Art,activity,museum,4.4,100,40.57631283530562,-74.13812336582549,2,0.55
-Wyckoff Farmhouse Museum,activity,museum,4.4,100,40.644340681393366,-73.92079629906307,2,0.55
-The Green Province Restaurant,meal,food,4.5,112,40.6663455,-73.992416,2,0.147
-Little Poland,meal,food,4.5,893,40.7311599,-73.9855329,1,0.299
-Bella Luce Restaurant and Bar,meal,food,4.5,454,40.8236345,-74.1555069,3,0.439
-Tribeca Dog Run,activity,park,4.77,149,40.71622982804909,-74.01205810346381,0,0.251
-Brooklyn Botanic Garden,activity,park,4.6,17000,40.6676,-73.9632,2,0.76
-Kingsbridge Heights Community Center,activity,park,4.79,336,40.87757107025213,-73.90063501352014,0,0.432
-Gracie Mansion,activity,museum,4.4,100,40.77611345003038,-73.9430684626868,2,0.55
-PortuCale Restaurant & Bar,meal,food,4.5,1022,40.72857,-74.165474,2,0.875
-Wave Hill,activity,museum,4.4,100,40.89788471476036,-73.91165376574718,2,0.55
-Maria's Restaurant,meal,food,4.6,68,40.8619485,-74.1160959,0,0.789
-Solomon R. Guggenheim Museum,activity,museum,4.4,100,40.78300947618501,-73.95891102040586,2,0.55
-Goethe-Institut New York,activity,museum,4.4,100,40.77916564085246,-73.96174204015233,2,0.55
-American Folk Art Museum,activity,museum,4.4,100,40.76162497138548,-73.97810302110001,2,0.55
-Sabor de Colombia Restaurant and Bakery,breakfast,food,4.3,482,40.6471804,-74.007895,2,0.536
-Museum Of Chinese In America,activity,museum,4.4,100,40.71945394633874,-73.99919191942232,2,0.55
-Staten Island Children's Museum,activity,museum,4.4,100,40.64270888224811,-74.10189210518134,2,0.55
-New York Tolerance Center,activity,museum,4.4,100,40.752422920262084,-73.9791241123914,2,0.55
-Harbor Defense Museum of Fort Hamilton,activity,museum,4.4,100,40.60900866850688,-74.03231077573365,2,0.55
-Bridge Park 3,activity,park,4.76,621,40.70019128125249,-73.98520100258659,0,0.575
-Restaurant Relax,meal,food,4.8,166,40.7247943,-73.9471566,1,0.282
-Chicos Pizza and Restaurant,meal,food,4.7,18,40.7909525,-74.0594537,1,0.892
-Bravo Restaurant,meal,food,4.4,61,40.7583094,-74.0383631,2,0.675
-Campino Restaurant,meal,food,4.5,774,40.7203816,-74.1527097,2,0.3
-Trolley Car Triangle,activity,park,4.78,719,40.76229865545693,-73.87240240329936,0,0.209
-LaGuardia and Wagner Archives,activity,museum,4.4,100,40.74396007246262,-73.93514567999574,2,0.55
-Howard Von Dohlen Playground,activity,park,4.77,331,40.69938187322777,-73.81287298246255,0,0.263
-Edge NYC,evening,viewpoint,4.6,28000,40.7541,-74.0008,3,0.88
-Lyons Pool,activity,park,4.77,619,40.63702398097983,-74.07426272942224,0,0.531
-Bridge Coffee Shop,breakfast,food,4.4,324,40.7022222,-73.9844444,1,0.121
-Davidson Ave. Community Gardeners Group,activity,park,4.76,538,40.8642066235701,-73.90080807157287,0,0.35
-Trattoria Pesce Pasta,meal,food,4.6,470,40.731175,-74.0031365,2,0.48
-Little Island,activity,park,4.6,9000,40.742,-74.0105,0,0.77
-Cloisters,activity,museum,4.4,100,40.86492363574811,-73.93173408706043,2,0.55
-South Street Seaport,activity,attraction,4.5,16000,40.7068,-74.0037,1,0.73
-Sawadeja Thai Restaurant,meal,food,4.6,375,40.8457843,-74.1607062,2,0.243
-J&V Grill Restaurant Cafeteria,breakfast,food,4.2,616,40.7699637,-74.1827351,1,0.105
-Brooklyn Heights Promenade,evening,evening_walk,4.8,12000,40.6983,-73.9967,0,0.78
-Lithuania Square,activity,park,4.76,757,40.7088828612984,-73.9509219576126,0,0.652
-Children's Museum of Manhattan,activity,museum,4.4,100,40.78587092106756,-73.97727391968168,2,0.55
-Portugalia Bar & Restaurant,meal,food,4.6,588,40.728895,-74.1517927,0,0.587
-Goodwin Gardens,activity,park,4.77,742,40.691135808626896,-73.92349914690695,0,0.562
-St. Patrick's Cathedral,activity,landmark,4.8,38000,40.7585,-73.976,0,0.86
-Museum of Contemporary African Diasporan Arts (MoCADA),activity,museum,4.4,100,40.68524514383062,-73.97442477664784,2,0.55
-New Museum of Contemporary Art,activity,museum,4.4,100,40.722346701845474,-73.99283879250072,2,0.55
-St. George Park,activity,park,4.76,521,40.64452364742082,-74.07787907820985,0,0.616
-Beacon Theatre,evening,theater,4.7,7600,40.7805,-73.981,3,0.8
-Garibaldi-Meucci Museum,activity,museum,4.4,100,40.6151652240151,-74.07387774290744,2,0.55
-Centreville Playground,activity,park,4.79,89,40.67064200522989,-73.83908687025921,0,0.254
-Pier 107 CVII,activity,park,4.78,595,40.789045421346465,-73.9365410864422,0,0.583
-Doughboy Park,activity,park,4.77,61,40.746348777025304,-73.90901259329927,0,0.477
-La Plaza Cultural,activity,park,4.77,389,40.72529426580836,-73.97870194477207,0,0.635
-Broad Channel Veteran's Park,activity,park,4.77,600,40.610871236023385,-73.81887166533004,0,0.467
-Pattanian Thai Restaurant,meal,food,4.7,146,40.710158,-73.899559,2,0.898
-West Farms Rapids,activity,park,4.79,780,40.84091741266711,-73.87792461406885,0,0.38
-Eleni’s,meal,food,4.5,391,40.7366,-73.9850687,4,0.421
-Fava Restaurant,meal,food,5.0,37,40.6127565,-74.1305873,2,0.684
-Sabor Y Punto Colombian Restaurant,meal,food,4.8,399,40.7939494,-74.0127946,2,0.396
-Otra Casita Restaurant & Bakery,breakfast,food,3.9,513,40.7320142,-74.1387576,2,0.177
-Central Park,activity,park,4.8,275000,40.7829,-73.9654,0,0.97
-Ocho Rios Seafood Restaurant & Lounge,meal,food,4.5,22,40.6256603,-73.9404253,0,0.312
-Museum of Jewish Heritage,activity,museum,4.4,100,40.705986647371226,-74.01858571588612,2,0.55
-Henry Hudson Park,activity,park,4.8,400,40.880766583510045,-73.92038601684239,0,0.698
-La Guayaca Restaurant,meal,food,4.4,651,40.7300213,-74.1592675,2,0.875
-Harvey Park,activity,park,4.78,138,40.78334033959831,-73.82287884935312,0,0.698
-Konoz Restaurant,meal,food,4.8,224,40.736385,-74.1707317,2,0.609
-Viva Mexico Restaurant,meal,food,4.6,166,40.6115017,-74.0101027,2,0.523
-Golden Grill Restaurant,meal,food,4.5,289,40.9009611,-74.0052556,1,0.403
-Museum of Modern Art (MoMA),activity,museum,4.4,100,40.76118664102449,-73.97700363152086,2,0.55
-Tony's Pizza,meal,food,4.6,1429,40.6992231,-73.9188171,2,0.1
-Bowne House,activity,museum,4.4,100,40.762886331946646,-73.82489046385625,2,0.55
-Holland Bay Restaurant,meal,food,4.7,126,40.6379451,-74.0792012,1,0.126
-Gottlieb's Restaurant,meal,food,4.6,994,40.7077159,-73.961362,2,0.863
-New York City Fire Museum,activity,museum,4.4,100,40.72557180583998,-74.00693426094169,2,0.55
-Nautilus Playground,activity,park,4.79,606,40.571723588589535,-73.9962199615247,0,0.462
-FARIDA - Central Asian Cuisine & Grill,meal,food,4.6,645,40.7071242,-74.0083922,2,0.532
-Fraunces Tavern Museum,activity,museum,4.4,100,40.703399275987856,-74.01133926317924,2,0.55
-Ellis Island,activity,museum,4.6,8900,40.6995,-74.0396,3,0.85
-Yemen Café,meal,food,4.5,2932,40.6898526,-73.9936946,2,0.206
-The Stand NYC,evening,comedy,4.6,2700,40.7382,-73.9824,2,0.72
-Lori Tavola Calda Restaurant & Catering,meal,food,5.0,8,40.8108555,-74.149847,0,0.403
-Lefferts Historic House,activity,museum,4.4,100,40.66437995594988,-73.96381416125242,2,0.55
-Success Garden,activity,park,4.76,651,40.66475750172893,-73.89733851835845,0,0.35
-Gorman Playground,activity,park,4.8,606,40.7622297824791,-73.88413299157024,0,0.597
-Summit Street Community Garden,activity,park,4.77,539,40.68245213968335,-74.00358508052533,0,0.277
-Chrysler Building,activity,landmark,4.6,11000,40.7516,-73.9755,0,0.78
-New York Comedy Club,evening,comedy,4.5,2500,40.7447,-73.9778,2,0.7
-Yeshiva University Museum,activity,museum,4.4,100,40.738045683847,-73.99381737049632,2,0.55
-Junior's Restaurant & Bakery,breakfast,food,4.4,11444,40.6901493,-73.9818736,2,0.275
-Joseph's Restaurant,meal,food,4.5,287,40.7048499,-74.0095927,3,0.728
-Rockefeller Center,activity,landmark,4.7,185000,40.7587,-73.9787,2,0.92
-LILLI RESTAURANT,meal,food,4.6,123,40.6396379,-73.9293459,0,0.796
-Guggenheim Museum,activity,museum,4.4,26000,40.783,-73.959,3,0.83
-Chito Gvrito,meal,food,4.7,469,40.7347628,-73.9858605,2,0.612
-Alice Austen House Museum,activity,museum,4.4,100,40.615120837755356,-74.06303178855111,2,0.55
-Frick Collection,activity,museum,4.4,100,40.77105465350546,-73.96708040539806,2,0.55
-Guantanamera,meal,food,4.4,2690,40.7658904,-73.9838214,2,0.146
-Park,activity,park,4.8,586,40.84122249566491,-73.88709208727796,0,0.323
-Radio City Music Hall,activity,landmark,4.7,26000,40.76,-73.98,2,0.82
-Beso,meal,food,4.5,1463,40.6402341,-74.0758332,2,0.276
-Tony Da Caneca,meal,food,4.6,490,40.7210077,-74.1560845,2,0.645
-Yankee Stadium,activity,attraction,4.7,49000,40.8296,-73.9262,3,0.72
-Governors Island,activity,park,4.6,6100,40.6895,-74.0168,1,0.72
-Minskoff Theatre,evening,theater,4.7,9800,40.7576,-73.9857,4,0.9
-Jackson Forest Garden,activity,park,4.79,259,40.82813015894384,-73.90245794861583,0,0.233
-Prospect Park,activity,park,4.7,42000,40.6602,-73.969,0,0.75
-El Patron Seafood & Restaurant,meal,food,4.7,23,40.861408,-74.1322526,0,0.42
-Maurice A FitzGerald Playground,activity,park,4.76,554,40.69030630532295,-73.83962515916588,0,0.471
-Bronx Historical Society & Musem,activity,museum,4.4,100,40.87823644134894,-73.87974874003561,2,0.55
-Elizabeth Restaurant,meal,food,4.7,68,40.7164957,-74.0780774,0,0.721
-Hunkar Restaurant,meal,food,4.7,685,40.8363079,-74.0920825,2,0.774
-Hudson Waterfront Museum and Showboat Barge,activity,museum,4.4,100,40.67557193487433,-74.01808694309555,2,0.55
-Rockaway Beach,activity,park,4.79,269,40.5774770987981,-73.83600597054277,0,0.628
-Chelsea Art Museum,activity,museum,4.4,100,40.74789760206738,-74.00731553374261,2,0.55
-Aragvi,meal,food,4.8,492,40.7512954,-73.972218,2,0.332
-Powell Playground,activity,park,4.79,452,40.671269292722876,-73.9048392988539,0,0.464
-Richard Rodgers Theatre,evening,theater,4.8,7800,40.759,-73.9867,4,0.92
-Ramonitas Restaurant,meal,food,4.6,47,40.7034721,-73.9411468,2,0.524
-Rosita's Restaurant Bakery,breakfast,food,3.6,47,40.754183,-74.170975,0,0.583
-Lola Restaurant,meal,food,4.6,36,40.6469968,-74.1900405,2,0.723
-Crown Shy,meal,food,4.5,1183,40.7065047,-74.0077715,3,0.571
-New York Public Library,activity,landmark,4.7,22000,40.7532,-73.9822,0,0.83
-Leo Baeck Institute,activity,museum,4.4,100,40.73802754297413,-73.99376449363902,2,0.55
-Aroma De Cafe Restaurant & Bakery,breakfast,food,4.5,473,40.866112,-74.1058208,1,0.124
-Granite St Block Association,activity,park,4.76,575,40.68235622133792,-73.90755421552267,0,0.678
-Dock Asian Eatery,meal,food,4.5,575,40.7062148,-73.9228243,2,0.157
-Museum of the Moving Image,activity,museum,4.4,100,40.75694448741239,-73.92451017252192,2,0.55
-"Breakfast, Lunch & Brunch Restaurant of Park Slope",breakfast,food,5.0,5,40.6669558,-73.9918603,0,0.612
-Holocaust Museum & Studies Center,activity,museum,4.4,100,40.87835786499017,-73.89098784384107,2,0.55
-Italian American Museum,activity,museum,4.4,100,40.719194628210495,-73.99749410687575,2,0.55
-New Asha Sri Lanka Restaurant,meal,food,4.7,348,40.6341992,-74.085324,1,0.568
-Souzafit Restaurant Hoboken,meal,food,4.5,109,40.7427533,-74.0290139,1,0.323
-The Metropolitan Museum of Art,activity,museum,4.8,82000,40.7794,-73.9632,3,0.95
-Paerdegat Park,activity,park,4.77,195,40.63785356676207,-73.93803869373832,0,0.556
-Luke J. Lang Square,activity,park,4.79,761,40.718571778378106,-73.90241831149265,0,0.549
-Staten Island Museum / Staten Island Institute of Arts & Sciences,activity,museum,4.4,100,40.64436917860095,-74.0776650626922,2,0.55
-One World Observatory,evening,viewpoint,4.7,61000,40.713,-74.0132,3,0.92
-Spanish Sangria,meal,food,4.5,447,40.7239227,-74.1453628,2,0.45
-Noble Maritime Collection,activity,museum,4.4,100,40.64431194442387,-74.10177203630597,2,0.55
-Aldys Restaurant,meal,food,4.8,85,40.759136,-74.0437191,0,0.618
-Dyckman Farmhouse,activity,museum,4.4,100,40.86713092093551,-73.92383914748758,2,0.55
-Colonie,meal,food,4.6,872,40.6908464,-73.9958422,3,0.602
-Dia Art Foundation,activity,museum,4.4,100,40.747894926234274,-74.00613537578622,2,0.55
-Union Square,activity,park,4.5,34000,40.7359,-73.9911,0,0.73
-CafeDelia,breakfast,food,4.9,434,40.7311025,-73.9933102,3,0.12
-North 5th Street Pier and Park,activity,park,4.78,735,40.72025358382456,-73.96460418202349,0,0.637
-El Sazon Mexican Restaurant,meal,food,4.7,59,40.862508,-74.1353279,2,0.549
-Venus Bar and Restaurant,meal,food,4.4,1545,40.8653004,-74.1286943,2,0.534
-Drumm Triangle,activity,park,4.78,676,40.699364295388825,-73.88824795990854,0,0.675
-უბანი,meal,food,4.7,518,40.625346,-74.029966,2,0.683
-Al Stabile Playground,activity,park,4.77,678,40.67726000021138,-73.83559844676465,0,0.542
-Rose Museum at Carnegie Hall,activity,museum,4.4,100,40.765012313344094,-73.9799105035754,2,0.55
-North Rochdale Playground,activity,park,4.76,639,40.679943419120264,-73.77487875698105,0,0.623
-Commodore Barry Park,activity,park,4.78,534,40.69743118044639,-73.9789442055747,0,0.622
-Barclay Triangle,activity,park,4.8,571,40.76137646820873,-73.86702131160969,0,0.447
-La Bottiglia Italian Restaurant,meal,food,4.7,110,40.6340999,-74.1356677,2,0.231
-Grand Central Terminal,activity,landmark,4.7,75000,40.7527,-73.9772,0,0.89
-La Casona Cafe Restaurant,breakfast,food,4.7,189,40.9053308,-74.1475929,1,0.641
-Kingsland Homestead,activity,museum,4.4,100,40.763595705057114,-73.82415641889934,2,0.55
-Gelone,meal,food,4.6,593,40.8010268,-74.1238354,2,0.803
-Hispanic Society of America Museum,activity,museum,4.4,100,40.833452146758084,-73.94682282230515,2,0.55
-Asia Society,activity,museum,4.4,100,40.76983378265351,-73.96428395726613,2,0.55
-McGuire Fields,activity,park,4.77,223,40.613555709320295,-73.8983791192289,0,0.529
-Avila’s Taqueria & Restaurant,meal,food,4.5,91,40.7904833,-74.0052837,0,0.789
-Dairy Palace,meal,food,4.5,351,40.611992,-74.1369568,2,0.14
-Whole Neighborhood Garden,activity,park,4.76,640,40.68981006145068,-73.95487591680596,0,0.332
-Museum of the City of New York,activity,museum,4.4,100,40.792509034510005,-73.95191697462884,2,0.55
-Nine Heroes Plaza,activity,park,4.77,659,40.74553567917352,-73.88910428864475,0,0.667
-Ukrainian Museum,activity,museum,4.4,100,40.7276767876997,-73.98975703078781,2,0.55
-Woods Playground,activity,park,4.77,620,40.674451751162316,-73.92890186322089,0,0.465
-Seward Park,activity,park,4.78,700,40.71461527382301,-73.98896851468551,0,0.532
-El Mirador Restaurant,meal,food,4.7,247,40.6487382,-74.1868535,1,0.312
-Sublime Restaurant,meal,food,4.7,14,40.8404284,-73.9980184,0,0.237
-Pio Pio Cafe & Restaurant 63,breakfast,food,4.1,409,40.7900769,-74.0101226,1,0.866
-Latinos Restaurant Bar,meal,food,4.8,8,40.6400404,-74.1309924,0,0.181
-Coney Island Museum,activity,museum,4.4,100,40.57526324252061,-73.97985598415269,2,0.55
-East Village History Project,activity,museum,4.4,100,40.72495970416682,-73.99272306225821,2,0.55
-New Dinette Restaurant,meal,food,4.7,40,40.6367046,-74.1341885,0,0.269
-Sixteen Oaks Grove,activity,park,4.77,442,40.75855657489107,-73.93831137678819,0,0.202
-Travis Triangle,activity,park,4.79,81,40.76674911247848,-73.81309049622219,0,0.676
-Clifton Thai Restaurant,meal,food,4.5,642,40.8759589,-74.1239998,1,0.489
-Museum of Arts & Design (MAD),activity,museum,4.4,100,40.76740607395742,-73.98200725142944,2,0.55
-Ukrainian East Village Restaurant,meal,food,4.4,694,40.7288915,-73.9870955,2,0.337
-Museum of Biblical Art,activity,museum,4.4,100,40.77025240986238,-73.98272584235525,2,0.55
-Chelsea Market,activity,attraction,4.5,54000,40.7424,-74.006,2,0.81
-Daily Provisions - West Village,meal,food,4.6,184,40.7292206,-74.0037316,2,0.169
-Isamu Noguchi Garden Museum,activity,museum,4.4,100,40.76695661305254,-73.93765514503832,2,0.55
-Happy Warrior Playground,activity,park,4.77,168,40.79559456825348,-73.96852954089029,0,0.616
-Madison Square Garden,activity,attraction,4.6,39000,40.7505,-73.9934,3,0.8
-Aleli Mexican Restaurant,meal,food,4.6,147,40.6291749,-74.0288935,1,0.116
-Al-Basha Restaurant Dine-In Only,meal,food,4.7,1943,40.8920051,-74.1424324,2,0.854
-Dr. Ronald McNair Park,activity,park,4.78,320,40.67066633533461,-73.96202666562586,0,0.432
-Yocateo Restaurant,meal,food,4.7,22,40.7212557,-74.1711807,0,0.352
-American Immigration History Center,activity,museum,4.4,100,40.69905626244391,-74.0396848374904,2,0.55
-Rubin Museum of Art,activity,museum,4.4,100,40.74002038014153,-73.99779152534921,2,0.55
-Lugo's Restaurant & Lounge,meal,food,4.5,443,40.696432,-73.8999544,2,0.779
-Dia at the Hispanic Society,activity,museum,4.4,100,40.83330210970132,-73.94649318169672,2,0.55
-Skyscraper Museum,activity,museum,4.4,100,40.70565752977975,-74.01756806833069,2,0.55
-Gershwin Theatre,evening,theater,4.7,9200,40.7623,-73.9852,4,0.89
-Gotham Comedy Club,evening,comedy,4.5,3100,40.7459,-73.998,2,0.73
-Museum of Modern Art,activity,museum,4.6,52000,40.7614,-73.9776,3,0.9
-Mexican Cultural Institute of New York,activity,museum,4.4,100,40.75078436678353,-73.97988117952895,2,0.55
-Chadwick's,meal,food,4.6,771,40.6215901,-74.0320454,2,0.463
-Blue Corn Restaurant,meal,food,5.0,43,40.6165779,-73.9930462,2,0.878
-Laico's,meal,food,4.6,688,40.7032457,-74.0950441,2,0.708
-First Oasis Restaurant,meal,food,4.5,160,40.6180065,-74.0305975,2,0.271
-Leo's Café & El Guame Restaurant,meal,food,4.5,236,40.7709063,-74.1626559,1,0.605
-Wadadli Style Caribbean Restaurant & Bakery,breakfast,food,4.3,20,40.7143124,-74.0759552,1,0.276
-Marc Forgione,meal,food,4.6,620,40.7164938,-74.0096073,3,0.611
-EL SALVADOREÑO CAFE RESTAURANT LLC,breakfast,food,3.9,125,40.7222874,-74.1714289,1,0.778
-Roosevelt Island Tramway,activity,attraction,4.5,6800,40.7614,-73.9642,1,0.71
-Coney Island,activity,attraction,4.4,35000,40.5749,-73.985,1,0.77
-Deja Vu Restaurant & Bar,meal,food,4.5,444,40.864111,-74.103811,2,0.29
-Van Cortlandt House Museum,activity,museum,4.4,100,40.89111116729143,-73.89482257025313,2,0.55
-Castlewood Playground,activity,park,4.77,376,40.74969488457299,-73.72153878043277,0,0.346
-Lee Young Hee Museum of Korean Culture,activity,museum,4.4,100,40.74719709497243,-73.98618833058292,2,0.55
-Whitney Museum of American Art,activity,museum,4.5,17000,40.7396,-74.0089,3,0.79
-Rose Center for Earth and Space (Hayden Planetarium),activity,museum,4.4,100,40.78285983221266,-73.97257491067647,2,0.55
-"BUNSIKNARA PLUS | Korean Restaurant in Little Ferry, NJ",meal,food,4.6,301,40.8551179,-74.0343587,2,0.713
-West Farms Soldiers Cemetery,activity,park,4.77,535,40.84374158017625,-73.87916275624742,0,0.493
-American Numismatic Society,activity,museum,4.4,100,40.72352659262823,-74.00701187920873,2,0.55
-Heckscher Playground,activity,park,4.79,518,40.69508760306839,-73.91830099307147,0,0.272
-Ho Ho Restaurant,meal,food,4.6,242,40.8336792,-74.0972351,2,0.359
-Oakland Gardens,activity,park,4.78,503,40.75335116875253,-73.75972515506304,0,0.587
-International Center of Photography,activity,museum,4.4,100,40.756021151222605,-73.983836726072,2,0.55
-15 Fox Place,meal,food,4.7,187,40.7337688,-74.0725027,0,0.508
-Tilden Playground,activity,park,4.79,721,40.647500753270606,-73.93147070280232,0,0.263
-Neue Galerie New York,activity,museum,4.4,100,40.78124233583781,-73.96024812606315,2,0.55
-Lokanta Turkish Restaurant,meal,food,4.9,75,40.6233791,-74.0253646,2,0.764
-Scandinavia House: The Nordic Center in America,activity,museum,4.4,100,40.74944689567966,-73.98008843538526,2,0.55
-Valentine-Varian House,activity,museum,4.4,100,40.877379824668694,-73.87942471849595,2,0.55
-Bicentennial Veterans Memorial Park,activity,park,4.77,270,40.82389786865168,-73.81363054192369,0,0.492
-Twist,meal,food,4.6,306,40.6522977,-74.0103947,3,0.155
-"The Freakatorium, El Museo Loco",activity,museum,4.4,100,40.719616728018636,-73.98501448982452,2,0.55
-Kitchen Grill,meal,food,4.6,197,40.6828375,-73.9644609,2,0.448
-Las Mexicanitas de la 37,meal,food,4.5,207,40.774714,-74.0271503,2,0.639
-Henry's End,meal,food,4.5,505,40.6987126,-73.9926451,3,0.459
-Cavalino's,meal,food,4.7,228,40.7912841,-74.004055,2,0.818
-El Rincon Mexicano Restaurant,meal,food,4.5,243,40.7567976,-74.1543425,0,0.789
-Coney Island Beach & Boardwalk,activity,park,4.8,736,40.57291596313478,-73.97922131113852,0,0.263
-Queens County Farm Museum,activity,museum,4.4,100,40.74556960429117,-73.72573660861673,2,0.55
-American Academy of Arts and Letters,activity,museum,4.4,100,40.833853500753314,-73.94729768541572,2,0.55
-CS 134 Community Improvement Garden,activity,park,4.77,700,40.83098254788332,-73.894985552343,0,0.646
-Jefferson Market Garden,activity,park,4.78,108,40.73438826612298,-73.9994411065682,0,0.238
-YKA Vibes Restaurant Bar and Grill,meal,food,4.8,39,40.660947,-73.9533178,2,0.268
-Sam Leggio Triangle,activity,park,4.79,592,40.6850937459446,-73.8819682953633,0,0.379
-Fat Bastard and Son's Restaurant,meal,food,4.6,108,40.856371,-74.048476,2,0.222
-LaGuardia Landing Lights,activity,park,4.8,156,40.76371225728411,-73.88928799848932,0,0.331
-Hart Island,activity,park,4.78,647,40.85203345182327,-73.76922191919763,0,0.354
-Junction Seafood Restaurant / Fast & Fresh Comida Típica,meal,food,4.5,97,40.7534246,-73.8720155,2,0.261
-Apollo Theater,activity,landmark,4.6,5200,40.81,-73.95,2,0.7
-Manhatta,meal,food,4.6,1871,40.7079974,-74.0088826,0,0.339
-South Street Seaport Museum,activity,museum,4.4,100,40.70660335756895,-74.00372094057576,2,0.55
-El Olivo Restaurant & Cafe,breakfast,food,4.1,208,40.8423458,-74.001187,1,0.224
-Pakshala Restaurant & Grill,meal,food,5.0,151,40.7429826,-73.8834453,2,0.542
-Statue of Liberty,activity,landmark,4.7,98000,40.6892,-74.0445,3,0.98
-The Franklin Bar & Restaurant,meal,food,4.6,162,40.7928932,-74.0625768,2,0.877
-Museum for African Art,activity,museum,4.4,100,40.74634173827231,-73.92822391104288,2,0.55
-Teddy’s Place,meal,food,4.5,445,40.6658932,-74.1171128,1,0.371
-Margrichante Garden,activity,park,4.79,638,40.81377504658426,-73.94340210612472,0,0.634
-Gouverneur Playground,activity,park,4.79,281,40.83585480178681,-73.90338106999116,0,0.35
-New York Historical Society,activity,museum,4.4,100,40.77927324139346,-73.97425753844574,2,0.55
-Old Stone House,activity,museum,4.4,100,40.672993473207185,-73.98461861468387,2,0.55
-Little Island Evening Walk,evening,evening_walk,4.6,9000,40.742,-74.0105,0,0.71
-CZEN Restaurant,meal,food,4.5,860,40.6323259,-73.9336629,2,0.896
-King Manor Museum,activity,museum,4.4,100,40.703042019259755,-73.80376062063522,2,0.55
-El Rio Nilo Restaurant,meal,food,4.9,128,40.8990816,-74.0563352,2,0.664
-O'Imperial Bar & Restaurant,meal,food,4.5,234,40.7569451,-74.1536229,2,0.839
-Darna Falafel,meal,food,4.7,365,40.6870485,-73.9937984,1,0.648
-Intrepid Sea-Air-Space Museum,activity,museum,4.4,100,40.764783273941696,-74.0008918064129,2,0.55
-American Museum of Natural History,activity,museum,4.6,21000,40.7813,-73.9739,3,0.88
-Washington Square Park,activity,park,4.6,43000,40.7308,-73.9973,0,0.84
-San Francisco Cafe & Restaurant,breakfast,food,4.2,86,40.7897671,-74.0145363,0,0.372
-Bowery Ballroom,evening,music,4.6,2100,40.7204,-73.9932,2,0.7
-"""El Macho"" Taquería & Restaurant",meal,food,4.6,302,40.7467498,-74.1559633,2,0.489
-National Museum of the American Indian,activity,museum,4.4,100,40.704321256986034,-74.01372704598201,2,0.55
-ZAZA,meal,food,4.5,946,40.7084781,-74.013525,2,0.178
-Ciccarone Park,activity,park,4.8,473,40.85598601866979,-73.88661219911617,0,0.223
-Mykonos Restaurant,meal,food,4.5,244,40.794383,-74.12836,2,0.179
-Patio Restaurant,meal,food,4.8,26,40.7704847,-74.0235089,0,0.392
-El Sabor Restaurant GM,meal,food,4.5,60,40.8558746,-74.1365146,0,0.455
-Anatolia Restaurant,meal,food,4.8,202,40.8933022,-74.1580248,1,0.322
-Guatemala Restaurant,meal,food,4.8,14,40.7550168,-74.17271,0,0.314
-Lahore Restaurant and Catering,meal,food,4.5,1616,40.7897093,-74.0574795,2,0.478
-Intrepid Sea Air & Space Museum,activity,museum,4.6,34000,40.7645,-73.9996,3,0.82
-Veselka,meal,food,4.6,6706,40.7290155,-73.9871139,2,0.801
-La Fortuna Mexican Restaurant,meal,food,4.7,51,40.640462,-74.1312001,2,0.297
-Jesse Owens Playground,activity,park,4.77,432,40.69152306115832,-73.93246763375227,0,0.552
-El Piloncito Restaurant & Multiservices,meal,food,4.5,51,40.880517,-74.0531913,2,0.746
-Mompou Tapas Bar & Restaurant,meal,food,4.4,1136,40.7313552,-74.1620451,2,0.545
-American Jewish Historical Society,activity,museum,4.4,100,40.738015384101416,-73.99392890421056,2,0.55
-Mi Guatemala Restaurant,meal,food,4.7,27,40.7831384,-74.020407,0,0.31
-Rockwood Music Hall,evening,music,4.5,1900,40.7221,-73.9886,2,0.69
-The Cloisters,activity,museum,4.8,8500,40.8649,-73.9317,3,0.75
-Mundo Latino Restaurant & Bakery,breakfast,food,4.7,29,40.8148562,-73.9967246,1,0.279
-Tompkins Square Park,activity,park,4.79,534,40.7261981000373,-73.98162110518724,0,0.395
-Brooklyn Bowl,evening,music,4.3,3200,40.7219,-73.9575,2,0.68
-Thomas J. Cuite Park,activity,park,4.76,585,40.6542714106446,-73.97879337135772,0,0.459
-Museum of Comic and Cartoon Art (MoCCA),activity,museum,4.4,100,40.7247979456424,-73.99670247583494,2,0.55
-El Imperial Restaurant,meal,food,4.4,384,40.766432,-74.1808065,2,0.869
-Ferdinando's Focacceria,meal,food,4.6,469,40.6842674,-74.001826,2,0.5
-Guayas Cevicheria Restaurant,meal,food,4.5,203,40.773652,-74.1847605,1,0.866
-Jeffrey's Hook lighthouse (Little Red Lighthouse),activity,museum,4.4,100,40.850220034849166,-73.94694494514727,2,0.55
-Center For Jewish History,activity,museum,4.4,100,40.737986764588406,-73.99386877223978,2,0.55
-Schomburg Center for Research in Black Culture,activity,museum,4.4,100,40.814612726277666,-73.94099076053165,2,0.55
-The High Line,activity,park,4.7,63000,40.748,-74.0048,0,0.91
-Chama Mama Chelsea,meal,food,4.6,1810,40.7384413,-73.9988997,2,0.677
-Madame Tussauds Wax Museum,activity,museum,4.4,100,40.75631816305801,-73.98870226140056,2,0.55
-Chapin Restaurant & Bakery,breakfast,food,4.4,23,40.7037947,-74.0801455,0,0.259
-National Lighthouse Museum,activity,museum,4.4,100,40.64094901557986,-74.07373713057605,2,0.55
-Drawing Center,activity,museum,4.4,100,40.72245118852784,-74.00290417204171,2,0.55
-Anne Frank Center USA,activity,museum,4.4,100,40.721127449476676,-73.99963036903092,2,0.55
-Joe & Pat's Pizzeria & Restaurant,meal,food,4.4,1180,40.612941,-74.122097,2,0.698
-La Casona SalvyCub Restaurant,meal,food,4.6,174,40.7751044,-74.0262712,0,0.405
-El Nuevo Caribe Restaurant,meal,food,5.0,1,40.6978979,-73.9251819,0,0.746
-Picazo's Pizza & Restaurant Place Corp,meal,food,5.0,8,40.6574336,-74.0040073,0,0.529
-Meredith Woods,activity,park,4.8,510,40.59765735645577,-74.19448041128229,0,0.331
-The Firehouse Family Restaurant & Bar,meal,food,4.6,549,40.8850123,-74.1092393,1,0.138
-Wall Street Grill,meal,food,4.6,1028,40.7049382,-74.0085917,3,0.313
-CC'S Jamaican Restaurant,meal,food,4.6,99,40.6345708,-73.9499281,1,0.312
-Mi Pueblito,meal,food,4.4,602,40.7650079,-74.1477812,1,0.226
-Children's Museum of the Arts,activity,museum,4.4,100,40.72074946881006,-73.99883836090484,2,0.55
-John J. Harvey Fireboat,activity,museum,4.4,100,40.75233019732761,-74.00965483733572,2,0.55
-CAFE TROPICAL RESTAURANT,breakfast,food,4.1,78,40.8936818,-74.0429332,1,0.369
-La Bella Vita restaurant,meal,food,4.6,2118,40.719798,-73.997406,2,0.83
+name,type,category,rating,review_count,latitude,longitude,price_level,tourist_score,importance
+Museum of American Finance,activity,museum,4.4,100,40.706484588627994,-74.00912160394257,2,0.55,regular
+O'Hara's Restaurant and Pub,meal,food,4.6,4660,40.7095008,-74.0126642,2,0.897,regular
+SUMMIT One Vanderbilt,evening,viewpoint,4.6,24000,40.7527,-73.9787,3,0.89,regular
+La Bohème Restaurant,meal,food,4.5,222,40.7406897,-74.0345202,0,0.848,regular
+Victory Sweet Shop/Victory Garden Cafe,breakfast,food,4.5,372,40.7730857,-73.9054343,2,0.17,regular
+Family c restaurant,meal,food,4.5,101,40.7553584,-74.1558624,0,0.684,regular
+Audubon Terrace,activity,museum,4.4,100,40.83358228246046,-73.94654590494326,2,0.55,regular
+Pita Bowl- Restaurant,meal,food,4.5,163,40.8118702,-74.1446742,2,0.899,regular
+La Kausa Restaurant,meal,food,4.5,620,40.8014036,-74.0071671,2,0.37,regular
+Thalassa Restaurant,meal,food,4.5,428,40.719221,-74.009549,3,0.514,regular
+Detective William T. Gunn Playground,activity,park,4.78,283,40.73226352943696,-73.73172454492193,0,0.267,regular
+BV Tuscany Restaurant,meal,food,4.7,271,40.888031,-74.019162,2,0.404,regular
+Family Meal at Blue Hill,meal,food,4.6,1143,40.7320465,-73.9996685,4,0.798,regular
+Maria Hernandez Park,activity,park,4.77,702,40.70324019473758,-73.92359250043185,0,0.352,regular
+Gotham Restaurant,meal,food,4.5,1334,40.734199,-73.9936942,4,0.62,regular
+Schilling Restaurant & Bar,meal,food,4.4,498,40.7085845,-74.0140166,3,0.567,regular
+Luciano's San Vito Restaurant,meal,food,4.5,537,40.6609116,-74.1206597,2,0.824,regular
+Queens Art Museum - Bulova Corporate Center,activity,museum,4.4,100,40.76460725545623,-73.89314845618621,2,0.55,regular
+Santino’s Gourmet Deli And Restaurant,meal,food,4.8,53,40.6310383,-74.1031427,1,0.164,regular
+Blue Note Jazz Club,evening,music,4.5,3900,40.7308,-74.0007,3,0.82,regular
+Comedy Cellar,evening,comedy,4.7,7200,40.73,-74.0006,2,0.86,regular
+Empire State Building Observatory,evening,viewpoint,4.7,112000,40.7484,-73.9857,3,0.94,regular
+Discovery Times Square Exposition,activity,museum,4.4,100,40.757501085511855,-73.98731863959442,2,0.55,regular
+Underbridge Dog Run,activity,park,4.78,686,40.7337770804636,-73.84518691153414,0,0.507,regular
+El Alazan Bar Restaurant,meal,food,4.9,154,40.8861686,-74.0414361,2,0.137,regular
+The Modern,meal,food,4.6,2124,40.761081,-73.976753,4,0.146,regular
+Yemen Cafe,breakfast,food,4.5,1456,40.6305163,-74.0220856,2,0.438,regular
+The Vessel,activity,attraction,4.3,32000,40.7538,-74.0022,0,0.74,regular
+Noula Restaurant,meal,food,4.9,138,40.651369,-73.9585179,2,0.595,regular
+King Solomon Palace Glatt Kosher Restaurant,meal,food,4.6,417,40.6138077,-73.9627709,2,0.843,regular
+Empire State Building,activity,landmark,4.7,112000,40.7484,-73.9857,3,0.95,iconic
+"Cooper-Hewitt, National Design Museum",activity,museum,4.4,100,40.78432573993682,-73.95778161975461,2,0.55,regular
+Joe's Restaurant,meal,food,4.6,812,40.7074372,-73.9032313,2,0.188,regular
+Lezzet Restaurant,meal,food,4.9,170,40.8960529,-74.1604719,0,0.789,regular
+Seguine Mansion,activity,museum,4.4,100,40.51521434364335,-74.19758929841912,2,0.55,regular
+Long Island Mews,activity,park,4.78,473,40.7360836240311,-73.89002971325671,0,0.447,regular
+New York Transit Museum,activity,museum,4.4,100,40.69052369812635,-73.9900259713183,2,0.55,regular
+9/11 Memorial & Museum,activity,museum,4.8,72000,40.7115,-74.0134,3,0.94,iconic
+DUMBO Waterfront,evening,evening_walk,4.7,18000,40.7033,-73.9903,0,0.8,regular
+Upside Craft Burger,meal,food,4.5,1091,40.6361688,-73.9906403,2,0.769,regular
+Marta,meal,food,4.5,1892,40.7444764,-73.9845825,2,0.887,regular
+The High Line at Sunset,evening,evening_walk,4.7,63000,40.748,-74.0048,0,0.82,regular
+El Patron,meal,food,4.6,187,40.6992524,-74.0951743,1,0.109,regular
+Q-BA Restaurant & Lounge,meal,food,4.7,118,40.8434926,-74.1299852,2,0.173,regular
+Battery Park,activity,park,4.6,35000,40.7033,-74.017,0,0.79,regular
+American Sephardi Federation / Sephardic House,activity,museum,4.4,100,40.73807723317813,-73.99388579658319,2,0.55,regular
+Bareli's Restaurant and Bar,meal,food,4.6,561,40.791255,-74.0549377,3,0.438,regular
+Fiorentini Restaurant,meal,food,4.5,273,40.827184,-74.1049405,0,0.635,regular
+Sebas Restaurant and Bakery,breakfast,food,4.2,191,40.8559399,-74.024998,2,0.659,regular
+Las Chelitas,meal,food,4.5,177,40.6213263,-74.0067324,2,0.557,regular
+Sol Azteca Mexican Restaurant,meal,food,4.8,310,40.7523596,-74.1573217,2,0.849,regular
+Hudson River Park Pier 45,evening,evening_walk,4.7,6200,40.7338,-74.0111,0,0.67,regular
+Tudor Malls,activity,park,4.8,292,40.674082618189566,-73.85184655315145,0,0.305,regular
+Hudson Yards,activity,attraction,4.5,27000,40.754,-74.0027,0,0.78,regular
+P.S. 1 Contemporary Art Center,activity,museum,4.4,100,40.74583946863492,-73.94621241792795,2,0.55,regular
+Frank Golden Park,activity,park,4.79,544,40.78485865246674,-73.83376025143342,0,0.552,regular
+Segovia Restaurant,meal,food,4.5,2173,40.8400487,-74.0486246,2,0.788,regular
+I Love Paraguay Restaurant,meal,food,4.6,1154,40.7409452,-73.9214274,2,0.311,regular
+Delicias Restaurant,meal,food,4.5,128,40.7821307,-74.0161616,2,0.438,regular
+Sandy Ground Historical Society,activity,museum,4.4,100,40.5409783547753,-74.21650281989129,2,0.55,regular
+Morris-Jumel Ecological Education Garden,activity,park,4.77,254,40.83574217315421,-73.93912042539512,0,0.601,regular
+Jacare Do Brasil Restaurant,meal,food,4.7,67,40.653781,-74.1821582,2,0.275,regular
+Le Coucou,meal,food,4.5,1576,40.7191167,-74.0001861,4,0.896,regular
+ilili Restaurant,meal,food,4.5,3411,40.7443583,-73.9877361,3,0.28,regular
+Oporto Restaurant,meal,food,4.7,30,40.7322309,-74.1408511,2,0.352,regular
+SoHo,activity,attraction,4.5,19000,40.7233,-74.003,0,0.76,regular
+Tenement Museum,activity,museum,4.4,100,40.718687698398995,-73.98967904824913,2,0.55,regular
+Broadway Theatre District,evening,theater,4.7,62000,40.759,-73.9845,4,0.95,iconic
+Istanbul Grill House Turkish Restaurant,meal,food,4.8,117,40.8944206,-74.1594443,2,0.286,regular
+Delia's Lounge & Restaurant,meal,food,4.6,346,40.6188425,-74.0332942,2,0.802,regular
+Hall Of Fame For Great Americans,activity,museum,4.4,100,40.85874716978858,-73.91397962918033,2,0.55,regular
+Amanda's,meal,food,4.5,682,40.7476512,-74.0281186,3,0.54,regular
+Birdland Jazz Club,evening,music,4.6,4200,40.7591,-73.9898,3,0.8,regular
+Panini Grill,meal,food,4.6,1301,40.6300851,-74.1081218,2,0.734,regular
+Project Roots,activity,park,4.78,620,40.702712533730434,-73.94799783466328,0,0.383,regular
+SAINT RESTAURANT BAR & SPEAKEASY,meal,food,4.5,647,40.7286979,-73.9872499,3,0.841,regular
+არგო,meal,food,4.6,412,40.6088299,-73.9618304,2,0.189,regular
+Me & Tommy's Restaurant & Bar,meal,food,4.7,350,40.7943949,-74.148635,2,0.624,regular
+Orchard Alley Garden,activity,park,4.78,248,40.721266907554494,-73.97842343528814,0,0.348,regular
+Roma Coffee Bar Restaurant & Pizzeria,breakfast,food,4.7,987,40.8756134,-74.1385676,2,0.689,regular
+Master Kitchen Restaurant,meal,food,4.7,24,40.8621686,-74.1141547,0,0.314,regular
+Brooklyn Children's Museum,activity,museum,4.4,100,40.67450699609931,-73.94401601383748,2,0.55,regular
+Paley Center For Media (formerly Museum Of Television & Radio),activity,museum,4.4,100,40.76057363859203,-73.9776016138105,2,0.55,regular
+Morris-Jumel Mansion,activity,museum,4.4,100,40.834447679265466,-73.93857438792728,2,0.55,regular
+The Jazz Museum in Harlem,activity,museum,4.4,100,40.80527638435791,-73.9380587417615,2,0.55,regular
+Bartow-Pell Mansion,activity,museum,4.4,100,40.87177831678272,-73.80557949995756,2,0.55,regular
+Brasil & Brazil Restaurant,meal,food,4.5,111,40.814142,-73.9975912,1,0.464,regular
+Morgan Library and Museum,activity,museum,4.4,100,40.74929507249673,-73.98132148561602,2,0.55,regular
+Bryant Park,activity,park,4.77,520,40.753420956654814,-73.98302992086975,0,0.483,regular
+Honey Badger | Fine Dining Restaurant,meal,food,4.5,168,40.6582688,-73.9599751,0,0.283,regular
+The Jewish Children's Museum,activity,museum,4.4,100,40.66891157732498,-73.94196177006319,2,0.55,regular
+Cedar Tree Garden,activity,park,4.79,227,40.687811039151285,-73.95915769290302,0,0.288,regular
+Evergreen Playground,activity,park,4.77,287,40.68596471009633,-73.91084472944337,0,0.599,regular
+La Ilusion Cuban Restaurant,meal,food,4.5,56,40.7856044,-74.0205218,0,0.438,regular
+Fulton Food Court,meal,food,4.5,73,40.6805966,-73.953942,0,0.727,regular
+Andrews Grove,activity,park,4.77,643,40.743373957137315,-73.95477250507045,0,0.568,regular
+Bronx Museum of the Arts (BXMA),activity,museum,4.4,100,40.83102977992849,-73.91975017724828,2,0.55,regular
+Municipal Art Society,activity,museum,4.4,100,40.75824830530754,-73.97499987035063,2,0.55,regular
+El Tina Riverdale Restaurant,meal,food,4.6,282,40.8808915,-73.9088142,0,0.613,regular
+The Little Food Cafe,breakfast,food,4.4,654,40.6575153,-74.1300022,1,0.504,regular
+Take Away & Cafe,breakfast,food,4.6,140,40.6347725,-74.0266518,1,0.814,regular
+Valentino Pier,activity,park,4.78,711,40.678264612779195,-74.01885562254502,0,0.682,regular
+Samuel Seabury Playground,activity,park,4.78,232,40.78533159303503,-73.95078765782611,0,0.49,regular
+National September 11 Memorial & Museum at the World Trade Center,activity,museum,4.4,100,40.70965448747792,-74.01091566131102,2,0.55,iconic
+Theodore Roosevelt Birthplace,activity,museum,4.4,100,40.738642014511264,-73.98904085250442,2,0.55,regular
+One World Trade Center,activity,landmark,4.7,61000,40.7127,-74.0134,3,0.93,iconic
+Times Square Evening Lights,evening,evening_walk,4.7,230000,40.758,-73.9855,0,0.86,iconic
+Markham Playground,activity,park,4.77,714,40.62332117508918,-74.14593279138387,0,0.359,regular
+New York City Police Museum,activity,museum,4.4,100,40.70347829082743,-74.00811754401903,2,0.55,regular
+Studio Museum in Harlem,activity,museum,4.4,100,40.808245476168075,-73.94772615470191,2,0.55,regular
+Cafe Colonial Restaurant,breakfast,food,4.0,1693,40.8526076,-73.8673579,2,0.174,regular
+Lakruwana Restaurant,meal,food,4.6,860,40.6257501,-74.0753052,2,0.203,regular
+Jackie Robinson Museum,activity,museum,4.4,100,40.72335066225381,-74.00664185516354,2,0.55,regular
+Jewish Museum,activity,museum,4.4,100,40.785402256425414,-73.95718705931057,2,0.55,regular
+Americas Society,activity,museum,4.4,100,40.76882422895272,-73.96597045258356,2,0.55,regular
+Flatiron Building,activity,landmark,4.6,18000,40.7411,-73.9897,0,0.8,regular
+Conch Playground,activity,park,4.76,693,40.59625115821626,-73.78048497777117,0,0.447,regular
+Brooklyn Bridge,activity,landmark,4.8,78000,40.7061,-73.9969,0,0.94,iconic
+Tottenville Shore Park,activity,park,4.78,531,40.5105765697526,-74.25343676350414,0,0.374,regular
+Morelos Restaurant,meal,food,4.5,19,40.8659925,-74.1161429,0,0.474,regular
+Cedric's at The Shed,meal,food,4.6,100,40.7531901,-74.0025158,0,0.54,regular
+Ellis Island Museum,activity,museum,4.4,100,40.69820755330298,-74.04132161794243,2,0.55,regular
+La Reggia,meal,food,4.5,363,40.7972888,-74.0635177,2,0.233,regular
+Kofte Piyaz,meal,food,4.6,255,40.6513824,-74.0034576,1,0.71,regular
+Bellevue South Park,activity,park,4.77,151,40.74011946451429,-73.97793046023932,0,0.674,regular
+Queens Museum of Art,activity,museum,4.4,100,40.7458428647494,-73.8467627581779,2,0.55,regular
+Pueblo Unido Garden,activity,park,4.79,522,40.79640378940426,-73.94712415609595,0,0.585,regular
+Rossini's,meal,food,4.5,567,40.7492299,-73.9789166,3,0.157,regular
+El Tina Harlem Restaurant,meal,food,4.5,973,40.8139344,-73.9565123,1,0.271,regular
+Pampangueña Restaurant,meal,food,4.7,30,40.720082,-74.0822251,0,0.467,regular
+Top of the Rock,evening,viewpoint,4.7,90000,40.7591,-73.9795,3,0.93,regular
+Pazza Luna Restaurant & Pizzeria,meal,food,4.5,290,40.8759556,-74.1058541,1,0.683,regular
+El Delicioso Mexican Restaurant,meal,food,4.7,36,40.7530282,-74.0399038,1,0.801,regular
+Salinas Restaurant,meal,food,4.6,1132,40.7436822,-74.0030697,3,0.151,regular
+Marani Restaurant,meal,food,4.7,918,40.7311972,-73.8597806,2,0.546,regular
+Metropolitan Museum of Art (MET),activity,museum,4.4,100,40.77942354199044,-73.96345111145274,2,0.55,regular
+Frank D. O'Connor Playground,activity,park,4.76,627,40.7444746342235,-73.88700418413727,0,0.271,regular
+YIVO Institute for Jewish Research,activity,museum,4.4,100,40.73795994708654,-73.99379427245329,2,0.55,regular
+Benninger Playground,activity,park,4.8,786,40.707050721220824,-73.8981846512136,0,0.439,regular
+Denino’s Pizzeria & Tavern,meal,food,4.6,2512,40.6302068,-74.1402479,2,0.765,regular
+El Museo del Barrio,activity,museum,4.4,100,40.793098920789426,-73.95136760111666,2,0.55,regular
+Brooklyn Historical Society,activity,museum,4.4,100,40.694802974910445,-73.99240540393131,2,0.55,regular
+Oceana,meal,food,4.5,1232,40.7597641,-73.9823074,4,0.531,regular
+Alexander Hamilton U.S. Custom House,activity,museum,4.4,100,40.703816216918035,-74.01375579519738,2,0.55,regular
+Montbellier Park,activity,park,4.76,581,40.675518240459546,-73.7563964509,0,0.647,regular
+Terrace Restaurant & Bakery,breakfast,food,4.8,562,40.6742312,-73.9823146,2,0.32,regular
+Cafe Milano Pizzeria and Restaurant,breakfast,food,4.2,358,40.6310462,-74.1029363,2,0.748,regular
+Chez Moi,meal,food,4.5,603,40.690753,-73.995638,2,0.197,regular
+National Academy Museum,activity,museum,4.4,100,40.78361316720407,-73.95849177369215,2,0.55,regular
+GP's Restaurant,meal,food,4.7,298,40.7911825,-74.0017622,2,0.832,regular
+Lincoln Center for the Performing Arts,evening,theater,4.8,19000,40.7725,-73.9835,3,0.87,iconic
+School of Visual Arts Museum,activity,museum,4.4,100,40.73875919099525,-73.98224232560065,2,0.55,regular
+"Chew The Fat: Bar, Lounge, and Grill",meal,food,4.5,65,40.6732902,-73.7911987,2,0.888,regular
+Mount Vernon Hotel Museum & Garden,activity,museum,4.4,100,40.76052578447419,-73.95971082928116,2,0.55,regular
+Little Bay Park,activity,park,4.79,321,40.789211569623916,-73.78887208107056,0,0.663,regular
+Earth Spirit Garden,activity,park,4.77,756,40.71257264768631,-73.95938818881002,0,0.325,regular
+Aroma & Sabor Restaurant,meal,food,4.7,106,40.7593287,-74.1884096,0,0.283,regular
+The Creative Little Garden,activity,park,4.79,370,40.724624166195866,-73.98259702566347,0,0.474,regular
+Mauricio’s Restaurant,meal,food,4.6,111,40.6954306,-74.0911098,0,0.858,regular
+Mexican Cantina Restaurant & Bar,meal,food,4.5,257,40.6129411,-74.1216104,2,0.439,regular
+The Bar Room at The Modern,meal,food,4.5,169,40.7609475,-73.9768318,0,0.422,regular
+TRUCE Garden,activity,park,4.8,433,40.80458653897291,-73.95302543979105,0,0.312,regular
+Myrna Peruvian Restaurant,meal,food,4.5,229,40.7982535,-74.1265003,2,0.445,regular
+Pasta Louise Restaurant,meal,food,4.5,393,40.6642062,-73.9807532,2,0.284,regular
+Merchant's House Museum,activity,museum,4.4,100,40.72765741724545,-73.99234604790877,2,0.55,regular
+Rockaway Beach Boardwalk,activity,park,4.78,349,40.58411670993501,-73.81368666885925,0,0.345,regular
+Museum of American Illustration,activity,museum,4.4,100,40.76471562244387,-73.96690030997947,2,0.55,regular
+Village Vanguard,evening,music,4.8,2200,40.736,-74.0016,3,0.81,regular
+POLONICA RESTAURANT,meal,food,4.5,227,40.6254807,-74.029996,2,0.269,regular
+Mosholu Parkway,activity,park,4.78,669,40.87600306593504,-73.88310620196408,0,0.365,regular
+The Simpson Restaurant and Bar,meal,food,4.6,2869,40.6832352,-73.9736167,2,0.53,regular
+La Loteria Restaurant,meal,food,4.4,59,40.8691539,-74.1210913,1,0.563,regular
+Bayview Terrace Park,activity,park,4.77,751,40.5260891130506,-74.16421939472424,0,0.356,regular
+Leña y Carbón Restaurant & Bar,meal,food,4.5,247,40.7437634,-74.1552805,2,0.252,regular
+Sony Wonder Technology Lab,activity,museum,4.4,100,40.76147030101873,-73.9735078210536,2,0.55,regular
+Istanbul Cafe and Restaurant,breakfast,food,4.3,1185,40.882406,-74.146421,2,0.571,regular
+Newport Playground,activity,park,4.77,799,40.6608212513875,-73.90694753680671,0,0.442,regular
+Antojos Colombianos Restaurant & Bakery,breakfast,food,4.2,513,40.747287,-74.1525308,2,0.745,regular
+Margon,meal,food,4.6,1121,40.7579064,-73.9839619,1,0.346,regular
+Dahesh Museum,activity,museum,4.4,100,40.76210697296256,-73.97304190142106,2,0.55,regular
+New York Hall of Science,activity,museum,4.4,100,40.74714778785817,-73.85168679568561,2,0.55,regular
+Times Square,activity,attraction,4.7,230000,40.758,-73.9855,0,0.96,iconic
+Underwood Park,activity,park,4.8,539,40.68851947582758,-73.96632788252225,0,0.463,regular
+Nicholas Roerich Museum,activity,museum,4.4,100,40.802913999614184,-73.96902249723335,2,0.55,regular
+Priory Restaurant,meal,food,4.5,184,40.7430731,-74.1861025,0,0.349,regular
+Straus Park,activity,park,4.77,380,40.8017101514699,-73.96816248501204,0,0.279,regular
+Stroud Playground,activity,park,4.76,788,40.674836322398576,-73.96198169151045,0,0.513,regular
+The Museum at FIT,activity,museum,4.4,100,40.74700837582729,-73.99392966775832,2,0.55,regular
+Paisano's,meal,food,4.4,1046,40.8267839,-74.1060853,2,0.502,regular
+Los Amigos Restaurant,meal,food,4.4,198,40.8482132,-73.8892747,1,0.782,regular
+Tutt Heights,meal,food,4.5,389,40.700213,-73.993316,1,0.252,regular
+Victory Garden's Group,activity,park,4.79,380,40.68908733557931,-73.92763454393203,0,0.632,regular
+Sarita's Restaurant & Bakery,breakfast,food,4.4,24,40.8129273,-74.0031578,0,0.62,regular
+Tequila Restaurant,meal,food,4.8,25,40.6229339,-74.0250892,2,0.587,regular
+Aruba Lounge & restaurant,meal,food,4.7,49,40.9064084,-74.1537001,0,0.417,regular
+Brooklyn Museum,activity,museum,4.7,12000,40.6712,-73.9636,2,0.74,regular
+Tadim Restaurant,meal,food,4.9,243,40.8951341,-74.1595259,2,0.562,regular
+Krakus Restaurant,meal,food,4.4,262,40.8547583,-74.1086611,1,0.224,regular
+Bay Breeze Park,activity,park,4.78,189,40.590701012153716,-73.81418439679332,0,0.242,regular
+Jacques Marchais Center Museum of Tibetan Art,activity,museum,4.4,100,40.57631283530562,-74.13812336582549,2,0.55,regular
+Wyckoff Farmhouse Museum,activity,museum,4.4,100,40.644340681393366,-73.92079629906307,2,0.55,regular
+The Green Province Restaurant,meal,food,4.5,112,40.6663455,-73.992416,2,0.147,regular
+Little Poland,meal,food,4.5,893,40.7311599,-73.9855329,1,0.299,regular
+Bella Luce Restaurant and Bar,meal,food,4.5,454,40.8236345,-74.1555069,3,0.439,regular
+Tribeca Dog Run,activity,park,4.77,149,40.71622982804909,-74.01205810346381,0,0.251,regular
+Brooklyn Botanic Garden,activity,park,4.6,17000,40.6676,-73.9632,2,0.76,regular
+Kingsbridge Heights Community Center,activity,park,4.79,336,40.87757107025213,-73.90063501352014,0,0.432,regular
+Gracie Mansion,activity,museum,4.4,100,40.77611345003038,-73.9430684626868,2,0.55,regular
+PortuCale Restaurant & Bar,meal,food,4.5,1022,40.72857,-74.165474,2,0.875,regular
+Wave Hill,activity,museum,4.4,100,40.89788471476036,-73.91165376574718,2,0.55,regular
+Maria's Restaurant,meal,food,4.6,68,40.8619485,-74.1160959,0,0.789,regular
+Solomon R. Guggenheim Museum,activity,museum,4.4,100,40.78300947618501,-73.95891102040586,2,0.55,regular
+Goethe-Institut New York,activity,museum,4.4,100,40.77916564085246,-73.96174204015233,2,0.55,regular
+American Folk Art Museum,activity,museum,4.4,100,40.76162497138548,-73.97810302110001,2,0.55,regular
+Sabor de Colombia Restaurant and Bakery,breakfast,food,4.3,482,40.6471804,-74.007895,2,0.536,regular
+Museum Of Chinese In America,activity,museum,4.4,100,40.71945394633874,-73.99919191942232,2,0.55,regular
+Staten Island Children's Museum,activity,museum,4.4,100,40.64270888224811,-74.10189210518134,2,0.55,regular
+New York Tolerance Center,activity,museum,4.4,100,40.752422920262084,-73.9791241123914,2,0.55,regular
+Harbor Defense Museum of Fort Hamilton,activity,museum,4.4,100,40.60900866850688,-74.03231077573365,2,0.55,regular
+Bridge Park 3,activity,park,4.76,621,40.70019128125249,-73.98520100258659,0,0.575,regular
+Restaurant Relax,meal,food,4.8,166,40.7247943,-73.9471566,1,0.282,regular
+Chicos Pizza and Restaurant,meal,food,4.7,18,40.7909525,-74.0594537,1,0.892,regular
+Bravo Restaurant,meal,food,4.4,61,40.7583094,-74.0383631,2,0.675,regular
+Campino Restaurant,meal,food,4.5,774,40.7203816,-74.1527097,2,0.3,regular
+Trolley Car Triangle,activity,park,4.78,719,40.76229865545693,-73.87240240329936,0,0.209,regular
+LaGuardia and Wagner Archives,activity,museum,4.4,100,40.74396007246262,-73.93514567999574,2,0.55,regular
+Howard Von Dohlen Playground,activity,park,4.77,331,40.69938187322777,-73.81287298246255,0,0.263,regular
+Edge NYC,evening,viewpoint,4.6,28000,40.7541,-74.0008,3,0.88,regular
+Lyons Pool,activity,park,4.77,619,40.63702398097983,-74.07426272942224,0,0.531,regular
+Bridge Coffee Shop,breakfast,food,4.4,324,40.7022222,-73.9844444,1,0.121,regular
+Davidson Ave. Community Gardeners Group,activity,park,4.76,538,40.8642066235701,-73.90080807157287,0,0.35,regular
+Trattoria Pesce Pasta,meal,food,4.6,470,40.731175,-74.0031365,2,0.48,regular
+Little Island,activity,park,4.6,9000,40.742,-74.0105,0,0.77,regular
+Cloisters,activity,museum,4.4,100,40.86492363574811,-73.93173408706043,2,0.55,regular
+South Street Seaport,activity,attraction,4.5,16000,40.7068,-74.0037,1,0.73,regular
+Sawadeja Thai Restaurant,meal,food,4.6,375,40.8457843,-74.1607062,2,0.243,regular
+J&V Grill Restaurant Cafeteria,breakfast,food,4.2,616,40.7699637,-74.1827351,1,0.105,regular
+Brooklyn Heights Promenade,evening,evening_walk,4.8,12000,40.6983,-73.9967,0,0.78,regular
+Lithuania Square,activity,park,4.76,757,40.7088828612984,-73.9509219576126,0,0.652,regular
+Children's Museum of Manhattan,activity,museum,4.4,100,40.78587092106756,-73.97727391968168,2,0.55,regular
+Portugalia Bar & Restaurant,meal,food,4.6,588,40.728895,-74.1517927,0,0.587,regular
+Goodwin Gardens,activity,park,4.77,742,40.691135808626896,-73.92349914690695,0,0.562,regular
+St. Patrick's Cathedral,activity,landmark,4.8,38000,40.7585,-73.976,0,0.86,regular
+Museum of Contemporary African Diasporan Arts (MoCADA),activity,museum,4.4,100,40.68524514383062,-73.97442477664784,2,0.55,regular
+New Museum of Contemporary Art,activity,museum,4.4,100,40.722346701845474,-73.99283879250072,2,0.55,regular
+St. George Park,activity,park,4.76,521,40.64452364742082,-74.07787907820985,0,0.616,regular
+Beacon Theatre,evening,theater,4.7,7600,40.7805,-73.981,3,0.8,regular
+Garibaldi-Meucci Museum,activity,museum,4.4,100,40.6151652240151,-74.07387774290744,2,0.55,regular
+Centreville Playground,activity,park,4.79,89,40.67064200522989,-73.83908687025921,0,0.254,regular
+Pier 107 CVII,activity,park,4.78,595,40.789045421346465,-73.9365410864422,0,0.583,regular
+Doughboy Park,activity,park,4.77,61,40.746348777025304,-73.90901259329927,0,0.477,regular
+La Plaza Cultural,activity,park,4.77,389,40.72529426580836,-73.97870194477207,0,0.635,regular
+Broad Channel Veteran's Park,activity,park,4.77,600,40.610871236023385,-73.81887166533004,0,0.467,regular
+Pattanian Thai Restaurant,meal,food,4.7,146,40.710158,-73.899559,2,0.898,regular
+West Farms Rapids,activity,park,4.79,780,40.84091741266711,-73.87792461406885,0,0.38,regular
+Eleni’s,meal,food,4.5,391,40.7366,-73.9850687,4,0.421,regular
+Fava Restaurant,meal,food,5.0,37,40.6127565,-74.1305873,2,0.684,regular
+Sabor Y Punto Colombian Restaurant,meal,food,4.8,399,40.7939494,-74.0127946,2,0.396,regular
+Otra Casita Restaurant & Bakery,breakfast,food,3.9,513,40.7320142,-74.1387576,2,0.177,regular
+Central Park,activity,park,4.8,275000,40.7829,-73.9654,0,0.97,iconic
+Ocho Rios Seafood Restaurant & Lounge,meal,food,4.5,22,40.6256603,-73.9404253,0,0.312,regular
+Museum of Jewish Heritage,activity,museum,4.4,100,40.705986647371226,-74.01858571588612,2,0.55,regular
+Henry Hudson Park,activity,park,4.8,400,40.880766583510045,-73.92038601684239,0,0.698,regular
+La Guayaca Restaurant,meal,food,4.4,651,40.7300213,-74.1592675,2,0.875,regular
+Harvey Park,activity,park,4.78,138,40.78334033959831,-73.82287884935312,0,0.698,regular
+Konoz Restaurant,meal,food,4.8,224,40.736385,-74.1707317,2,0.609,regular
+Viva Mexico Restaurant,meal,food,4.6,166,40.6115017,-74.0101027,2,0.523,regular
+Golden Grill Restaurant,meal,food,4.5,289,40.9009611,-74.0052556,1,0.403,regular
+Museum of Modern Art,activity,museum,4.6,52000,40.7614,-73.9776,3,0.9,iconic
+Tony's Pizza,meal,food,4.6,1429,40.6992231,-73.9188171,2,0.1,regular
+Bowne House,activity,museum,4.4,100,40.762886331946646,-73.82489046385625,2,0.55,regular
+Holland Bay Restaurant,meal,food,4.7,126,40.6379451,-74.0792012,1,0.126,regular
+Gottlieb's Restaurant,meal,food,4.6,994,40.7077159,-73.961362,2,0.863,regular
+New York City Fire Museum,activity,museum,4.4,100,40.72557180583998,-74.00693426094169,2,0.55,regular
+Nautilus Playground,activity,park,4.79,606,40.571723588589535,-73.9962199615247,0,0.462,regular
+FARIDA - Central Asian Cuisine & Grill,meal,food,4.6,645,40.7071242,-74.0083922,2,0.532,regular
+Fraunces Tavern Museum,activity,museum,4.4,100,40.703399275987856,-74.01133926317924,2,0.55,regular
+Ellis Island,activity,museum,4.6,8900,40.6995,-74.0396,3,0.85,regular
+Yemen Café,meal,food,4.5,2932,40.6898526,-73.9936946,2,0.206,regular
+The Stand NYC,evening,comedy,4.6,2700,40.7382,-73.9824,2,0.72,regular
+Lori Tavola Calda Restaurant & Catering,meal,food,5.0,8,40.8108555,-74.149847,0,0.403,regular
+Lefferts Historic House,activity,museum,4.4,100,40.66437995594988,-73.96381416125242,2,0.55,regular
+Success Garden,activity,park,4.76,651,40.66475750172893,-73.89733851835845,0,0.35,regular
+Gorman Playground,activity,park,4.8,606,40.7622297824791,-73.88413299157024,0,0.597,regular
+Summit Street Community Garden,activity,park,4.77,539,40.68245213968335,-74.00358508052533,0,0.277,regular
+Chrysler Building,activity,landmark,4.6,11000,40.7516,-73.9755,0,0.78,regular
+New York Comedy Club,evening,comedy,4.5,2500,40.7447,-73.9778,2,0.7,regular
+Yeshiva University Museum,activity,museum,4.4,100,40.738045683847,-73.99381737049632,2,0.55,regular
+Junior's Restaurant & Bakery,breakfast,food,4.4,11444,40.6901493,-73.9818736,2,0.275,regular
+Joseph's Restaurant,meal,food,4.5,287,40.7048499,-74.0095927,3,0.728,regular
+Rockefeller Center,activity,landmark,4.7,185000,40.7587,-73.9787,2,0.92,iconic
+LILLI RESTAURANT,meal,food,4.6,123,40.6396379,-73.9293459,0,0.796,regular
+Guggenheim Museum,activity,museum,4.4,26000,40.783,-73.959,3,0.83,regular
+Chito Gvrito,meal,food,4.7,469,40.7347628,-73.9858605,2,0.612,regular
+Alice Austen House Museum,activity,museum,4.4,100,40.615120837755356,-74.06303178855111,2,0.55,regular
+Frick Collection,activity,museum,4.4,100,40.77105465350546,-73.96708040539806,2,0.55,regular
+Guantanamera,meal,food,4.4,2690,40.7658904,-73.9838214,2,0.146,regular
+Park,activity,park,4.8,586,40.84122249566491,-73.88709208727796,0,0.323,regular
+Radio City Music Hall,activity,landmark,4.7,26000,40.76,-73.98,2,0.82,iconic
+Beso,meal,food,4.5,1463,40.6402341,-74.0758332,2,0.276,regular
+Tony Da Caneca,meal,food,4.6,490,40.7210077,-74.1560845,2,0.645,regular
+Yankee Stadium,activity,attraction,4.7,49000,40.8296,-73.9262,3,0.72,regular
+Governors Island,activity,park,4.6,6100,40.6895,-74.0168,1,0.72,regular
+Minskoff Theatre,evening,theater,4.7,9800,40.7576,-73.9857,4,0.9,regular
+Jackson Forest Garden,activity,park,4.79,259,40.82813015894384,-73.90245794861583,0,0.233,regular
+Prospect Park,activity,park,4.7,42000,40.6602,-73.969,0,0.75,regular
+El Patron Seafood & Restaurant,meal,food,4.7,23,40.861408,-74.1322526,0,0.42,regular
+Maurice A FitzGerald Playground,activity,park,4.76,554,40.69030630532295,-73.83962515916588,0,0.471,regular
+Bronx Historical Society & Musem,activity,museum,4.4,100,40.87823644134894,-73.87974874003561,2,0.55,regular
+Elizabeth Restaurant,meal,food,4.7,68,40.7164957,-74.0780774,0,0.721,regular
+Hunkar Restaurant,meal,food,4.7,685,40.8363079,-74.0920825,2,0.774,regular
+Hudson Waterfront Museum and Showboat Barge,activity,museum,4.4,100,40.67557193487433,-74.01808694309555,2,0.55,regular
+Rockaway Beach,activity,park,4.79,269,40.5774770987981,-73.83600597054277,0,0.628,regular
+Chelsea Art Museum,activity,museum,4.4,100,40.74789760206738,-74.00731553374261,2,0.55,regular
+Aragvi,meal,food,4.8,492,40.7512954,-73.972218,2,0.332,regular
+Powell Playground,activity,park,4.79,452,40.671269292722876,-73.9048392988539,0,0.464,regular
+Richard Rodgers Theatre,evening,theater,4.8,7800,40.759,-73.9867,4,0.92,regular
+Ramonitas Restaurant,meal,food,4.6,47,40.7034721,-73.9411468,2,0.524,regular
+Rosita's Restaurant Bakery,breakfast,food,3.6,47,40.754183,-74.170975,0,0.583,regular
+Lola Restaurant,meal,food,4.6,36,40.6469968,-74.1900405,2,0.723,regular
+Crown Shy,meal,food,4.5,1183,40.7065047,-74.0077715,3,0.571,regular
+New York Public Library,activity,landmark,4.7,22000,40.7532,-73.9822,0,0.83,iconic
+Leo Baeck Institute,activity,museum,4.4,100,40.73802754297413,-73.99376449363902,2,0.55,regular
+Aroma De Cafe Restaurant & Bakery,breakfast,food,4.5,473,40.866112,-74.1058208,1,0.124,regular
+Granite St Block Association,activity,park,4.76,575,40.68235622133792,-73.90755421552267,0,0.678,regular
+Dock Asian Eatery,meal,food,4.5,575,40.7062148,-73.9228243,2,0.157,regular
+Museum of the Moving Image,activity,museum,4.4,100,40.75694448741239,-73.92451017252192,2,0.55,regular
+"Breakfast, Lunch & Brunch Restaurant of Park Slope",breakfast,food,5.0,5,40.6669558,-73.9918603,0,0.612,regular
+Holocaust Museum & Studies Center,activity,museum,4.4,100,40.87835786499017,-73.89098784384107,2,0.55,regular
+Italian American Museum,activity,museum,4.4,100,40.719194628210495,-73.99749410687575,2,0.55,regular
+New Asha Sri Lanka Restaurant,meal,food,4.7,348,40.6341992,-74.085324,1,0.568,regular
+Souzafit Restaurant Hoboken,meal,food,4.5,109,40.7427533,-74.0290139,1,0.323,regular
+The Metropolitan Museum of Art,activity,museum,4.8,82000,40.7794,-73.9632,3,0.95,regular
+Paerdegat Park,activity,park,4.77,195,40.63785356676207,-73.93803869373832,0,0.556,regular
+Luke J. Lang Square,activity,park,4.79,761,40.718571778378106,-73.90241831149265,0,0.549,regular
+Staten Island Museum / Staten Island Institute of Arts & Sciences,activity,museum,4.4,100,40.64436917860095,-74.0776650626922,2,0.55,regular
+One World Observatory,evening,viewpoint,4.7,61000,40.713,-74.0132,3,0.92,regular
+Spanish Sangria,meal,food,4.5,447,40.7239227,-74.1453628,2,0.45,regular
+Noble Maritime Collection,activity,museum,4.4,100,40.64431194442387,-74.10177203630597,2,0.55,regular
+Aldys Restaurant,meal,food,4.8,85,40.759136,-74.0437191,0,0.618,regular
+Dyckman Farmhouse,activity,museum,4.4,100,40.86713092093551,-73.92383914748758,2,0.55,regular
+Colonie,meal,food,4.6,872,40.6908464,-73.9958422,3,0.602,regular
+Dia Art Foundation,activity,museum,4.4,100,40.747894926234274,-74.00613537578622,2,0.55,regular
+Union Square,activity,park,4.5,34000,40.7359,-73.9911,0,0.73,regular
+CafeDelia,breakfast,food,4.9,434,40.7311025,-73.9933102,3,0.12,regular
+North 5th Street Pier and Park,activity,park,4.78,735,40.72025358382456,-73.96460418202349,0,0.637,regular
+El Sazon Mexican Restaurant,meal,food,4.7,59,40.862508,-74.1353279,2,0.549,regular
+Venus Bar and Restaurant,meal,food,4.4,1545,40.8653004,-74.1286943,2,0.534,regular
+Drumm Triangle,activity,park,4.78,676,40.699364295388825,-73.88824795990854,0,0.675,regular
+უბანი,meal,food,4.7,518,40.625346,-74.029966,2,0.683,regular
+Al Stabile Playground,activity,park,4.77,678,40.67726000021138,-73.83559844676465,0,0.542,regular
+Rose Museum at Carnegie Hall,activity,museum,4.4,100,40.765012313344094,-73.9799105035754,2,0.55,regular
+North Rochdale Playground,activity,park,4.76,639,40.679943419120264,-73.77487875698105,0,0.623,regular
+Commodore Barry Park,activity,park,4.78,534,40.69743118044639,-73.9789442055747,0,0.622,regular
+Barclay Triangle,activity,park,4.8,571,40.76137646820873,-73.86702131160969,0,0.447,regular
+La Bottiglia Italian Restaurant,meal,food,4.7,110,40.6340999,-74.1356677,2,0.231,regular
+Grand Central Terminal,activity,landmark,4.7,75000,40.7527,-73.9772,0,0.89,regular
+La Casona Cafe Restaurant,breakfast,food,4.7,189,40.9053308,-74.1475929,1,0.641,regular
+Kingsland Homestead,activity,museum,4.4,100,40.763595705057114,-73.82415641889934,2,0.55,regular
+Gelone,meal,food,4.6,593,40.8010268,-74.1238354,2,0.803,regular
+Hispanic Society of America Museum,activity,museum,4.4,100,40.833452146758084,-73.94682282230515,2,0.55,regular
+Asia Society,activity,museum,4.4,100,40.76983378265351,-73.96428395726613,2,0.55,regular
+McGuire Fields,activity,park,4.77,223,40.613555709320295,-73.8983791192289,0,0.529,regular
+Avila’s Taqueria & Restaurant,meal,food,4.5,91,40.7904833,-74.0052837,0,0.789,regular
+Dairy Palace,meal,food,4.5,351,40.611992,-74.1369568,2,0.14,regular
+Whole Neighborhood Garden,activity,park,4.76,640,40.68981006145068,-73.95487591680596,0,0.332,regular
+Museum of the City of New York,activity,museum,4.4,100,40.792509034510005,-73.95191697462884,2,0.55,regular
+Nine Heroes Plaza,activity,park,4.77,659,40.74553567917352,-73.88910428864475,0,0.667,regular
+Ukrainian Museum,activity,museum,4.4,100,40.7276767876997,-73.98975703078781,2,0.55,regular
+Woods Playground,activity,park,4.77,620,40.674451751162316,-73.92890186322089,0,0.465,regular
+Seward Park,activity,park,4.78,700,40.71461527382301,-73.98896851468551,0,0.532,regular
+El Mirador Restaurant,meal,food,4.7,247,40.6487382,-74.1868535,1,0.312,regular
+Sublime Restaurant,meal,food,4.7,14,40.8404284,-73.9980184,0,0.237,regular
+Pio Pio Cafe & Restaurant 63,breakfast,food,4.1,409,40.7900769,-74.0101226,1,0.866,regular
+Latinos Restaurant Bar,meal,food,4.8,8,40.6400404,-74.1309924,0,0.181,regular
+Coney Island Museum,activity,museum,4.4,100,40.57526324252061,-73.97985598415269,2,0.55,regular
+East Village History Project,activity,museum,4.4,100,40.72495970416682,-73.99272306225821,2,0.55,regular
+New Dinette Restaurant,meal,food,4.7,40,40.6367046,-74.1341885,0,0.269,regular
+Sixteen Oaks Grove,activity,park,4.77,442,40.75855657489107,-73.93831137678819,0,0.202,regular
+Travis Triangle,activity,park,4.79,81,40.76674911247848,-73.81309049622219,0,0.676,regular
+Clifton Thai Restaurant,meal,food,4.5,642,40.8759589,-74.1239998,1,0.489,regular
+Museum of Arts & Design (MAD),activity,museum,4.4,100,40.76740607395742,-73.98200725142944,2,0.55,regular
+Ukrainian East Village Restaurant,meal,food,4.4,694,40.7288915,-73.9870955,2,0.337,regular
+Museum of Biblical Art,activity,museum,4.4,100,40.77025240986238,-73.98272584235525,2,0.55,regular
+Chelsea Market,activity,attraction,4.5,54000,40.7424,-74.006,2,0.81,regular
+Daily Provisions - West Village,meal,food,4.6,184,40.7292206,-74.0037316,2,0.169,regular
+Isamu Noguchi Garden Museum,activity,museum,4.4,100,40.76695661305254,-73.93765514503832,2,0.55,regular
+Happy Warrior Playground,activity,park,4.77,168,40.79559456825348,-73.96852954089029,0,0.616,regular
+Madison Square Garden,activity,attraction,4.6,39000,40.7505,-73.9934,3,0.8,iconic
+Aleli Mexican Restaurant,meal,food,4.6,147,40.6291749,-74.0288935,1,0.116,regular
+Al-Basha Restaurant Dine-In Only,meal,food,4.7,1943,40.8920051,-74.1424324,2,0.854,regular
+Dr. Ronald McNair Park,activity,park,4.78,320,40.67066633533461,-73.96202666562586,0,0.432,regular
+Yocateo Restaurant,meal,food,4.7,22,40.7212557,-74.1711807,0,0.352,regular
+American Immigration History Center,activity,museum,4.4,100,40.69905626244391,-74.0396848374904,2,0.55,regular
+Rubin Museum of Art,activity,museum,4.4,100,40.74002038014153,-73.99779152534921,2,0.55,regular
+Lugo's Restaurant & Lounge,meal,food,4.5,443,40.696432,-73.8999544,2,0.779,regular
+Dia at the Hispanic Society,activity,museum,4.4,100,40.83330210970132,-73.94649318169672,2,0.55,regular
+Skyscraper Museum,activity,museum,4.4,100,40.70565752977975,-74.01756806833069,2,0.55,regular
+Gershwin Theatre,evening,theater,4.7,9200,40.7623,-73.9852,4,0.89,regular
+Gotham Comedy Club,evening,comedy,4.5,3100,40.7459,-73.998,2,0.73,regular
+Mexican Cultural Institute of New York,activity,museum,4.4,100,40.75078436678353,-73.97988117952895,2,0.55,regular
+Chadwick's,meal,food,4.6,771,40.6215901,-74.0320454,2,0.463,regular
+Blue Corn Restaurant,meal,food,5.0,43,40.6165779,-73.9930462,2,0.878,regular
+Laico's,meal,food,4.6,688,40.7032457,-74.0950441,2,0.708,regular
+First Oasis Restaurant,meal,food,4.5,160,40.6180065,-74.0305975,2,0.271,regular
+Leo's Café & El Guame Restaurant,meal,food,4.5,236,40.7709063,-74.1626559,1,0.605,regular
+Wadadli Style Caribbean Restaurant & Bakery,breakfast,food,4.3,20,40.7143124,-74.0759552,1,0.276,regular
+Marc Forgione,meal,food,4.6,620,40.7164938,-74.0096073,3,0.611,regular
+EL SALVADOREÑO CAFE RESTAURANT LLC,breakfast,food,3.9,125,40.7222874,-74.1714289,1,0.778,regular
+Roosevelt Island Tramway,activity,attraction,4.5,6800,40.7614,-73.9642,1,0.71,regular
+Coney Island,activity,attraction,4.4,35000,40.5749,-73.985,1,0.77,regular
+Deja Vu Restaurant & Bar,meal,food,4.5,444,40.864111,-74.103811,2,0.29,regular
+Van Cortlandt House Museum,activity,museum,4.4,100,40.89111116729143,-73.89482257025313,2,0.55,regular
+Castlewood Playground,activity,park,4.77,376,40.74969488457299,-73.72153878043277,0,0.346,regular
+Lee Young Hee Museum of Korean Culture,activity,museum,4.4,100,40.74719709497243,-73.98618833058292,2,0.55,regular
+Whitney Museum of American Art,activity,museum,4.5,17000,40.7396,-74.0089,3,0.79,regular
+Rose Center for Earth and Space (Hayden Planetarium),activity,museum,4.4,100,40.78285983221266,-73.97257491067647,2,0.55,regular
+"BUNSIKNARA PLUS | Korean Restaurant in Little Ferry, NJ",meal,food,4.6,301,40.8551179,-74.0343587,2,0.713,regular
+West Farms Soldiers Cemetery,activity,park,4.77,535,40.84374158017625,-73.87916275624742,0,0.493,regular
+American Numismatic Society,activity,museum,4.4,100,40.72352659262823,-74.00701187920873,2,0.55,regular
+Heckscher Playground,activity,park,4.79,518,40.69508760306839,-73.91830099307147,0,0.272,regular
+Ho Ho Restaurant,meal,food,4.6,242,40.8336792,-74.0972351,2,0.359,regular
+Oakland Gardens,activity,park,4.78,503,40.75335116875253,-73.75972515506304,0,0.587,regular
+International Center of Photography,activity,museum,4.4,100,40.756021151222605,-73.983836726072,2,0.55,regular
+15 Fox Place,meal,food,4.7,187,40.7337688,-74.0725027,0,0.508,regular
+Tilden Playground,activity,park,4.79,721,40.647500753270606,-73.93147070280232,0,0.263,regular
+Neue Galerie New York,activity,museum,4.4,100,40.78124233583781,-73.96024812606315,2,0.55,regular
+Lokanta Turkish Restaurant,meal,food,4.9,75,40.6233791,-74.0253646,2,0.764,regular
+Scandinavia House: The Nordic Center in America,activity,museum,4.4,100,40.74944689567966,-73.98008843538526,2,0.55,regular
+Valentine-Varian House,activity,museum,4.4,100,40.877379824668694,-73.87942471849595,2,0.55,regular
+Bicentennial Veterans Memorial Park,activity,park,4.77,270,40.82389786865168,-73.81363054192369,0,0.492,regular
+Twist,meal,food,4.6,306,40.6522977,-74.0103947,3,0.155,regular
+"The Freakatorium, El Museo Loco",activity,museum,4.4,100,40.719616728018636,-73.98501448982452,2,0.55,regular
+Kitchen Grill,meal,food,4.6,197,40.6828375,-73.9644609,2,0.448,regular
+Las Mexicanitas de la 37,meal,food,4.5,207,40.774714,-74.0271503,2,0.639,regular
+Henry's End,meal,food,4.5,505,40.6987126,-73.9926451,3,0.459,regular
+Cavalino's,meal,food,4.7,228,40.7912841,-74.004055,2,0.818,regular
+El Rincon Mexicano Restaurant,meal,food,4.5,243,40.7567976,-74.1543425,0,0.789,regular
+Coney Island Beach & Boardwalk,activity,park,4.8,736,40.57291596313478,-73.97922131113852,0,0.263,regular
+Queens County Farm Museum,activity,museum,4.4,100,40.74556960429117,-73.72573660861673,2,0.55,regular
+American Academy of Arts and Letters,activity,museum,4.4,100,40.833853500753314,-73.94729768541572,2,0.55,regular
+CS 134 Community Improvement Garden,activity,park,4.77,700,40.83098254788332,-73.894985552343,0,0.646,regular
+Jefferson Market Garden,activity,park,4.78,108,40.73438826612298,-73.9994411065682,0,0.238,regular
+YKA Vibes Restaurant Bar and Grill,meal,food,4.8,39,40.660947,-73.9533178,2,0.268,regular
+Sam Leggio Triangle,activity,park,4.79,592,40.6850937459446,-73.8819682953633,0,0.379,regular
+Fat Bastard and Son's Restaurant,meal,food,4.6,108,40.856371,-74.048476,2,0.222,regular
+LaGuardia Landing Lights,activity,park,4.8,156,40.76371225728411,-73.88928799848932,0,0.331,regular
+Hart Island,activity,park,4.78,647,40.85203345182327,-73.76922191919763,0,0.354,regular
+Junction Seafood Restaurant / Fast & Fresh Comida Típica,meal,food,4.5,97,40.7534246,-73.8720155,2,0.261,regular
+Apollo Theater,activity,landmark,4.6,5200,40.81,-73.95,2,0.7,regular
+Manhatta,meal,food,4.6,1871,40.7079974,-74.0088826,0,0.339,regular
+South Street Seaport Museum,activity,museum,4.4,100,40.70660335756895,-74.00372094057576,2,0.55,regular
+El Olivo Restaurant & Cafe,breakfast,food,4.1,208,40.8423458,-74.001187,1,0.224,regular
+Pakshala Restaurant & Grill,meal,food,5.0,151,40.7429826,-73.8834453,2,0.542,regular
+Statue of Liberty,activity,landmark,4.7,98000,40.6892,-74.0445,3,0.98,iconic
+The Franklin Bar & Restaurant,meal,food,4.6,162,40.7928932,-74.0625768,2,0.877,regular
+Museum for African Art,activity,museum,4.4,100,40.74634173827231,-73.92822391104288,2,0.55,regular
+Teddy’s Place,meal,food,4.5,445,40.6658932,-74.1171128,1,0.371,regular
+Margrichante Garden,activity,park,4.79,638,40.81377504658426,-73.94340210612472,0,0.634,regular
+Gouverneur Playground,activity,park,4.79,281,40.83585480178681,-73.90338106999116,0,0.35,regular
+New York Historical Society,activity,museum,4.4,100,40.77927324139346,-73.97425753844574,2,0.55,regular
+Old Stone House,activity,museum,4.4,100,40.672993473207185,-73.98461861468387,2,0.55,regular
+Little Island Evening Walk,evening,evening_walk,4.6,9000,40.742,-74.0105,0,0.71,regular
+CZEN Restaurant,meal,food,4.5,860,40.6323259,-73.9336629,2,0.896,regular
+King Manor Museum,activity,museum,4.4,100,40.703042019259755,-73.80376062063522,2,0.55,regular
+El Rio Nilo Restaurant,meal,food,4.9,128,40.8990816,-74.0563352,2,0.664,regular
+O'Imperial Bar & Restaurant,meal,food,4.5,234,40.7569451,-74.1536229,2,0.839,regular
+Darna Falafel,meal,food,4.7,365,40.6870485,-73.9937984,1,0.648,regular
+Intrepid Sea-Air-Space Museum,activity,museum,4.4,100,40.764783273941696,-74.0008918064129,2,0.55,regular
+American Museum of Natural History,activity,museum,4.6,21000,40.7813,-73.9739,3,0.88,regular
+Washington Square Park,activity,park,4.6,43000,40.7308,-73.9973,0,0.84,regular
+San Francisco Cafe & Restaurant,breakfast,food,4.2,86,40.7897671,-74.0145363,0,0.372,regular
+Bowery Ballroom,evening,music,4.6,2100,40.7204,-73.9932,2,0.7,regular
+"""El Macho"" Taquería & Restaurant",meal,food,4.6,302,40.7467498,-74.1559633,2,0.489,regular
+National Museum of the American Indian,activity,museum,4.4,100,40.704321256986034,-74.01372704598201,2,0.55,regular
+ZAZA,meal,food,4.5,946,40.7084781,-74.013525,2,0.178,regular
+Ciccarone Park,activity,park,4.8,473,40.85598601866979,-73.88661219911617,0,0.223,regular
+Mykonos Restaurant,meal,food,4.5,244,40.794383,-74.12836,2,0.179,regular
+Patio Restaurant,meal,food,4.8,26,40.7704847,-74.0235089,0,0.392,regular
+El Sabor Restaurant GM,meal,food,4.5,60,40.8558746,-74.1365146,0,0.455,regular
+Anatolia Restaurant,meal,food,4.8,202,40.8933022,-74.1580248,1,0.322,regular
+Guatemala Restaurant,meal,food,4.8,14,40.7550168,-74.17271,0,0.314,regular
+Lahore Restaurant and Catering,meal,food,4.5,1616,40.7897093,-74.0574795,2,0.478,regular
+Intrepid Sea Air & Space Museum,activity,museum,4.6,34000,40.7645,-73.9996,3,0.82,regular
+Veselka,meal,food,4.6,6706,40.7290155,-73.9871139,2,0.801,regular
+La Fortuna Mexican Restaurant,meal,food,4.7,51,40.640462,-74.1312001,2,0.297,regular
+Jesse Owens Playground,activity,park,4.77,432,40.69152306115832,-73.93246763375227,0,0.552,regular
+El Piloncito Restaurant & Multiservices,meal,food,4.5,51,40.880517,-74.0531913,2,0.746,regular
+Mompou Tapas Bar & Restaurant,meal,food,4.4,1136,40.7313552,-74.1620451,2,0.545,regular
+American Jewish Historical Society,activity,museum,4.4,100,40.738015384101416,-73.99392890421056,2,0.55,regular
+Mi Guatemala Restaurant,meal,food,4.7,27,40.7831384,-74.020407,0,0.31,regular
+Rockwood Music Hall,evening,music,4.5,1900,40.7221,-73.9886,2,0.69,regular
+The Cloisters,activity,museum,4.8,8500,40.8649,-73.9317,3,0.75,regular
+Mundo Latino Restaurant & Bakery,breakfast,food,4.7,29,40.8148562,-73.9967246,1,0.279,regular
+Tompkins Square Park,activity,park,4.79,534,40.7261981000373,-73.98162110518724,0,0.395,regular
+Brooklyn Bowl,evening,music,4.3,3200,40.7219,-73.9575,2,0.68,regular
+Thomas J. Cuite Park,activity,park,4.76,585,40.6542714106446,-73.97879337135772,0,0.459,regular
+Museum of Comic and Cartoon Art (MoCCA),activity,museum,4.4,100,40.7247979456424,-73.99670247583494,2,0.55,regular
+El Imperial Restaurant,meal,food,4.4,384,40.766432,-74.1808065,2,0.869,regular
+Ferdinando's Focacceria,meal,food,4.6,469,40.6842674,-74.001826,2,0.5,regular
+Guayas Cevicheria Restaurant,meal,food,4.5,203,40.773652,-74.1847605,1,0.866,regular
+Jeffrey's Hook lighthouse (Little Red Lighthouse),activity,museum,4.4,100,40.850220034849166,-73.94694494514727,2,0.55,regular
+Center For Jewish History,activity,museum,4.4,100,40.737986764588406,-73.99386877223978,2,0.55,regular
+Schomburg Center for Research in Black Culture,activity,museum,4.4,100,40.814612726277666,-73.94099076053165,2,0.55,regular
+The High Line,activity,park,4.7,63000,40.748,-74.0048,0,0.91,regular
+Chama Mama Chelsea,meal,food,4.6,1810,40.7384413,-73.9988997,2,0.677,regular
+Madame Tussauds Wax Museum,activity,museum,4.4,100,40.75631816305801,-73.98870226140056,2,0.55,regular
+Chapin Restaurant & Bakery,breakfast,food,4.4,23,40.7037947,-74.0801455,0,0.259,regular
+National Lighthouse Museum,activity,museum,4.4,100,40.64094901557986,-74.07373713057605,2,0.55,regular
+Drawing Center,activity,museum,4.4,100,40.72245118852784,-74.00290417204171,2,0.55,regular
+Anne Frank Center USA,activity,museum,4.4,100,40.721127449476676,-73.99963036903092,2,0.55,regular
+Joe & Pat's Pizzeria & Restaurant,meal,food,4.4,1180,40.612941,-74.122097,2,0.698,regular
+La Casona SalvyCub Restaurant,meal,food,4.6,174,40.7751044,-74.0262712,0,0.405,regular
+El Nuevo Caribe Restaurant,meal,food,5.0,1,40.6978979,-73.9251819,0,0.746,regular
+Picazo's Pizza & Restaurant Place Corp,meal,food,5.0,8,40.6574336,-74.0040073,0,0.529,regular
+Meredith Woods,activity,park,4.8,510,40.59765735645577,-74.19448041128229,0,0.331,regular
+The Firehouse Family Restaurant & Bar,meal,food,4.6,549,40.8850123,-74.1092393,1,0.138,regular
+Wall Street Grill,meal,food,4.6,1028,40.7049382,-74.0085917,3,0.313,regular
+CC'S Jamaican Restaurant,meal,food,4.6,99,40.6345708,-73.9499281,1,0.312,regular
+Mi Pueblito,meal,food,4.4,602,40.7650079,-74.1477812,1,0.226,regular
+Children's Museum of the Arts,activity,museum,4.4,100,40.72074946881006,-73.99883836090484,2,0.55,regular
+John J. Harvey Fireboat,activity,museum,4.4,100,40.75233019732761,-74.00965483733572,2,0.55,regular
+CAFE TROPICAL RESTAURANT,breakfast,food,4.1,78,40.8936818,-74.0429332,1,0.369,regular
+La Bella Vita restaurant,meal,food,4.6,2118,40.719798,-73.997406,2,0.83,regular

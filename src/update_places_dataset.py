@@ -24,7 +24,28 @@ FINAL_COLUMNS = [
     "longitude",
     "price_level",
     "tourist_score",
+    "importance",
 ]
+
+ICONIC_NAMES = {
+    "central park",
+    "museum of modern art",
+    "museum of modern art moma",
+    "times square",
+    "times square evening lights",
+    "statue of liberty",
+    "empire state building",
+    "brooklyn bridge",
+    "rockefeller center",
+    "one world trade center",
+    "911 memorial museum",
+    "national september 11 memorial museum at the world trade center",
+    "new york public library",
+    "madison square garden",
+    "radio city music hall",
+    "lincoln center for the performing arts",
+    "broadway theatre district",
+}
 
 CATEGORY_PRIORITY = {
     "attraction": 8,
@@ -58,8 +79,10 @@ def safe_int(value, default=0):
 
 def normalize_name(name):
     name = name.lower().strip()
+    name = re.sub(r"\bmoma\b", "museum of modern art", name)
     name = re.sub(r"[^\w\s]", "", name)
     name = re.sub(r"\s+", " ", name)
+    name = name.replace("museum of modern art museum of modern art", "museum of modern art")
     return name
 
 
@@ -90,6 +113,11 @@ def clean_row(row):
         "longitude": longitude,
         "price_level": safe_int(row.get("price_level")),
         "tourist_score": safe_float(row.get("tourist_score")),
+        "importance": (
+            "iconic"
+            if normalize_name(name) in ICONIC_NAMES
+            else str(row.get("importance", "regular") or "regular").strip()
+        ),
     }
 
 

@@ -33,6 +33,7 @@ def safe_int(value: str, default: int = 0) -> int:
 
 def convert_numeric_fields(row: dict) -> dict:
     converted = dict(row)
+    converted["importance"] = str(row.get("importance", "regular") or "regular").strip()
 
     for field, field_type in NUMERIC_FIELDS.items():
         if field_type is int:
