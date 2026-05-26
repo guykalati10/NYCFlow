@@ -1,3 +1,5 @@
+import time
+
 import pygad
 
 from fitness import calculate_trip_fitness
@@ -108,22 +110,32 @@ def optimize_trip(days: int, pace: str, selected_interests: list[str], places: l
         _, best_fitness, _ = ga_instance.best_solution()
         fitness_history.append(best_fitness)
 
+        generation = ga_instance.generations_completed
+        if generation % 10 == 0:
+            population_fitness = ga_instance.last_generation_fitness
+            average_fitness = sum(population_fitness) / len(population_fitness)
+            print(
+                f"Generation {generation}: "
+                f"best fitness = {best_fitness:.2f}, "
+                f"average fitness = {average_fitness:.2f}"
+            )
+
     print(f"Total places: {len(places)}")
     print(f"Number of genes: {len(slot_sequence)}")
     print(f"Slot sequence: {slot_sequence}")
     print(f"Gene space used: {gene_space}")
 
     ga_instance = pygad.GA(
-        num_generations=80,
-        sol_per_pop=60,
-        num_parents_mating=20,
+        num_generations=200,
+        sol_per_pop=120,
+        num_parents_mating=30,
         num_genes=len(slot_sequence),
         gene_space=gene_space,
         gene_type=int,
         parent_selection_type="sss",
         crossover_type="single_point",
         mutation_type="random",
-        mutation_probability=0.15,
+        mutation_probability=0.08,
         mutation_by_replacement=True,
         fitness_func=fitness_func,
         on_generation=on_generation,
@@ -131,7 +143,11 @@ def optimize_trip(days: int, pace: str, selected_interests: list[str], places: l
         suppress_warnings=True,
     )
 
+    start_time = time.perf_counter()
     ga_instance.run()
+    runtime = time.perf_counter() - start_time
+    print(f"Optimization runtime: {runtime:.2f} seconds")
+
     best_solution, best_fitness, _ = ga_instance.best_solution()
     best_trip = solution_to_trip(best_solution, days, pace, places)
 
