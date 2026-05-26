@@ -1,7 +1,7 @@
 from data_loader import load_places
 from distance import trip_total_distance
-from fitness import calculate_trip_fitness
-from trip_generator import generate_random_trip
+from ga_optimizer import optimize_trip
+from visualization import plot_fitness_progress
 
 
 def format_place(place: dict) -> str:
@@ -28,12 +28,16 @@ def main() -> None:
     selected_interests = ["museum", "park", "music"]
 
     places = load_places()
-    trip = generate_random_trip(days=days, pace=pace, places=places)
+    trip, best_fitness, fitness_history = optimize_trip(
+        days=days,
+        pace=pace,
+        selected_interests=selected_interests,
+        places=places,
+    )
     total_distance = trip_total_distance(trip)
-    fitness_score = calculate_trip_fitness(trip, selected_interests)
 
-    print("NYCFlow Random Trip Example")
-    print("===========================")
+    print("NYCFlow Optimized Trip Example")
+    print("==============================")
     print(f"Days: {days}")
     print(f"Pace: {pace}")
     print(f"Selected interests: {', '.join(selected_interests)}")
@@ -41,7 +45,9 @@ def main() -> None:
     print("\nTrip Summary")
     print("-" * 40)
     print(f"Total distance: {total_distance:.2f} km")
-    print(f"Fitness score: {fitness_score:.2f}")
+    print(f"Best fitness: {best_fitness:.2f}")
+
+    plot_fitness_progress(fitness_history)
 
 
 if __name__ == "__main__":
