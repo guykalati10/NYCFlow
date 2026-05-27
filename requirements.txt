@@ -9,3 +9,5 @@ streamlit-folium
 fastapi
 uvicorn
 pydantic
+openai
+python-dotenv

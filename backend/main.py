@@ -1,8 +1,11 @@
 from pathlib import Path
+import os
 import sys
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+from openai import OpenAI
 
 from backend.schemas import GenerateTripRequest, GenerateTripResponse
 
@@ -10,11 +13,15 @@ from backend.schemas import GenerateTripRequest, GenerateTripResponse
 ROOT_DIR = Path(__file__).resolve().parents[1]
 SRC_DIR = ROOT_DIR / "src"
 sys.path.append(str(SRC_DIR))
+load_dotenv(ROOT_DIR / ".env")
 
 from data_loader import load_places  # noqa: E402
 from distance import trip_day_distance, trip_total_distance  # noqa: E402
 from ga_optimizer import optimize_trip  # noqa: E402
 
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+openai_client = OpenAI(api_key=OPENAI_API_KEY) if OPENAI_API_KEY else None
 
 app = FastAPI(title="NYCFlow API", version="0.1.0")
 
@@ -32,11 +39,62 @@ app.add_middleware(
 )
 
 
-def generate_place_explanation(place: dict, day_number: int, interests: list[str]) -> str:
+def placeholder_place_explanation(
+    place: dict,
+    day_number: int,
+    slot: str,
+    interests: list[str],
+) -> str:
     return (
         f"{place['name']} fits Day {day_number} as part of a balanced NYC route "
         "based on your selected trip preferences."
     )
+
+
+def generate_place_explanation(
+    place: dict,
+    day_number: int,
+    slot: str,
+    selected_interests: list[str],
+) -> str:
+    print(f"OPENAI_API_KEY exists: {bool(OPENAI_API_KEY)}")
+    print(f"Generating explanation for: {place['name']}")
+
+    fallback = placeholder_place_explanation(
+        place,
+        day_number,
+        slot,
+        selected_interests,
+    )
+
+    if openai_client is None:
+        return fallback
+
+    interests_text = ", ".join(selected_interests) if selected_interests else "none"
+
+    prompt = (
+        "Write exactly one short sentence in a friendly travel-guide style. "
+        "Explain why this stop fits the itinerary. Mention selected interests "
+        "only if directly relevant.\n\n"
+        f"Place: {place['name']}\n"
+        f"Category: {place.get('category', 'unknown')}\n"
+        f"Slot: {slot}\n"
+        f"Day: {day_number}\n"
+        f"Selected interests: {interests_text}"
+    )
+
+    try:
+        response = openai_client.responses.create(
+            model="gpt-5-mini",
+            input=prompt,
+            max_output_tokens=200,
+            reasoning={"effort": "minimal"},
+        )
+        explanation = response.output_text.strip()
+        return explanation or fallback
+    except Exception as error:
+        print(f"OpenAI explanation failed for {place['name']}: {error}")
+        return fallback
 
 
 def serialize_trip(
@@ -50,9 +108,10 @@ def serialize_trip(
 
         for item in day_plan:
             place = item["place"]
+            slot = item["slot"]
             stops.append(
                 {
-                    "slot": item["slot"],
+                    "slot": slot,
                     "name": place["name"],
                     "category": place["category"],
                     "rating": float(place["rating"]),
@@ -62,6 +121,7 @@ def serialize_trip(
                     "explanation": generate_place_explanation(
                         place,
                         day_number,
+                        slot,
                         interests,
                     ),
                 }
@@ -93,6 +153,7 @@ def generate_trip(request: GenerateTripRequest) -> dict:
         places=places,
     )
 
+    # Explanations are generated only after optimization, never during GA fitness.
     return {
         "trip": serialize_trip(trip, request.interests),
         "total_distance_km": round(trip_total_distance(trip), 2),
