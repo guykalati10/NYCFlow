@@ -3,3 +3,6 @@ tensorflow==2.18.0
 pytest==8.3.4
 pygad
 matplotlib
+streamlit
+folium
+streamlit-folium
