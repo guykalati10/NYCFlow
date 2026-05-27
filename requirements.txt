@@ -6,3 +6,6 @@ matplotlib
 streamlit
 folium
 streamlit-folium
+fastapi
+uvicorn
+pydantic

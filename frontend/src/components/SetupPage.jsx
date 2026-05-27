@@ -1,0 +1,88 @@
+import { useState } from "react";
+
+const INTERESTS = ["museum", "park", "music", "theater", "comedy"];
+
+export default function SetupPage({ onGenerateTrip, loading, error }) {
+  const [days, setDays] = useState(2);
+  const [pace, setPace] = useState("regular");
+  const [interests, setInterests] = useState(["museum", "park", "music"]);
+
+  function toggleInterest(interest) {
+    setInterests((current) =>
+      current.includes(interest)
+        ? current.filter((item) => item !== interest)
+        : [...current, interest]
+    );
+  }
+
+  function submitTrip() {
+    onGenerateTrip({
+      days: Number(days),
+      pace,
+      interests,
+    });
+  }
+
+  return (
+    <main className="setup-page">
+      <section className="setup-panel">
+        <p className="eyebrow">NYCFlow</p>
+        <h1>Plan your NYC trip</h1>
+        <p className="setup-copy">
+          Choose your pace and interests. NYCFlow uses a Genetic Algorithm to
+          optimize a multi-day route through food, landmarks, museums, parks,
+          and evening experiences.
+        </p>
+
+        <div className="form-stack">
+          <label>
+            Number of days
+            <input
+              type="number"
+              min="1"
+              max="7"
+              value={days}
+              onChange={(event) => setDays(event.target.value)}
+            />
+          </label>
+
+          <label>
+            Pace
+            <select value={pace} onChange={(event) => setPace(event.target.value)}>
+              <option value="low">Low - relaxed</option>
+              <option value="regular">Regular - balanced</option>
+              <option value="high">High - packed</option>
+            </select>
+          </label>
+
+          <div>
+            <span className="field-label">Interests</span>
+            <div className="chip-row">
+              {INTERESTS.map((interest) => (
+                <button
+                  key={interest}
+                  type="button"
+                  className={`chip ${interests.includes(interest) ? "selected" : ""}`}
+                  onClick={() => toggleInterest(interest)}
+                >
+                  {interest}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {error ? <div className="error-box">{error}</div> : null}
+
+          <button
+            type="button"
+            className="primary-button"
+            onClick={submitTrip}
+            disabled={loading}
+          >
+            {loading ? "Optimizing..." : "Generate Trip"}
+          </button>
+        </div>
+      </section>
+    </main>
+  );
+}
