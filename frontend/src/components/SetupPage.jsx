@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Logo from "./Logo.jsx";
 
 const INTERESTS = ["museum", "park", "music", "theater", "comedy"];
 
@@ -35,21 +36,7 @@ export default function SetupPage({ onGenerateTrip, loading, error }) {
       <div className="station-dot dot-four" />
 
       <section className="setup-panel">
-        <div className="logo-lockup" aria-label="NYCFlow logo">
-          <div className="logo-routes">
-            <span className="route-dot route-blue">A</span>
-            <span className="route-dot route-orange">F</span>
-            <span className="route-dot route-green">4</span>
-          </div>
-          <div className="logo-word">
-            NYC<span>Flow</span>
-          </div>
-          <div className="logo-underline">
-            <i />
-            <i />
-            <i />
-          </div>
-        </div>
+        <Logo />
         <h1>Plan your NYC trip</h1>
         <p className="setup-copy">
           Choose your pace and interests. NYCFlow uses a Genetic Algorithm to

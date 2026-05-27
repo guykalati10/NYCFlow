@@ -1,16 +1,38 @@
 import { useState } from "react";
 import DayPanel from "./DayPanel.jsx";
+import Logo from "./Logo.jsx";
 import StopCard from "./StopCard.jsx";
 import TripMap from "./TripMap.jsx";
+import {
+  Line,
+  LineChart,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 
 export default function ResultsPage({ result, settings, onNewTrip }) {
   const [openDay, setOpenDay] = useState(null);
   const [selectedStop, setSelectedStop] = useState(null);
+  const dayLabel = settings.days === 1 ? "1 day" : `${settings.days} days`;
+  const fitnessData = result.fitness_history.map((fitness, index) => ({
+    generation: index + 1,
+    fitness,
+  }));
 
   return (
     <main className="results-page">
+      <div className="subway-line line-blue" />
+      <div className="subway-line line-orange" />
+      <div className="subway-line line-green" />
+      <div className="subway-line line-red" />
+      <div className="station-dot dot-one" />
+      <div className="station-dot dot-two" />
+      <div className="station-dot dot-three" />
+
       <nav className="topbar">
-        <div className="brand">NYCFlow</div>
+        <Logo compact />
         <button type="button" className="nav-button" onClick={onNewTrip}>
           Plan a new trip
         </button>
@@ -21,7 +43,7 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
           <div className="summary-header">
             <h1>Your itinerary</h1>
             <p>
-              {settings.days} day(s) · {settings.pace} pace · interests:{" "}
+              {dayLabel} · {settings.pace} pace · interests:{" "}
               {settings.interests.length ? settings.interests.join(", ") : "none"}
             </p>
           </div>
@@ -33,15 +55,7 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
               label="Places"
               value={result.trip.reduce((total, day) => total + day.stops.length, 0)}
             />
-            <MetricCard label="Days" value={result.trip.length} />
-          </div>
-
-          <div className="distance-strip">
-            {result.trip.map((day) => (
-              <div key={day.day} className="distance-pill">
-                Day {day.day}: {day.distance_km} km
-              </div>
-            ))}
+            <MetricCard label="Days" value={dayLabel} />
           </div>
 
           {selectedStop ? (
@@ -63,13 +77,27 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
             ))}
           </div>
 
-          <details className="fitness-panel">
-            <summary>Fitness progress</summary>
-            <div className="fitness-history">
-              Final fitness:{" "}
-              {result.fitness_history[result.fitness_history.length - 1]?.toFixed(2)}
-            </div>
-          </details>
+          <section className="fitness-panel">
+            <h2>Fitness Progress</h2>
+            <ResponsiveContainer width="100%" height={220}>
+              <LineChart data={fitnessData} margin={{ top: 8, right: 12, bottom: 8, left: -12 }}>
+                <XAxis dataKey="generation" tick={{ fontSize: 11 }} />
+                <YAxis tick={{ fontSize: 11 }} width={42} />
+                <Tooltip
+                  formatter={(value) => [Number(value).toFixed(2), "Best fitness"]}
+                  labelFormatter={(label) => `Generation ${label}`}
+                />
+                <Line
+                  type="monotone"
+                  dataKey="fitness"
+                  stroke="#2563eb"
+                  strokeWidth={3}
+                  dot={false}
+                  activeDot={{ r: 5 }}
+                />
+              </LineChart>
+            </ResponsiveContainer>
+          </section>
         </aside>
 
         <section className="map-panel">

@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
+    "leaflet": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "leaflet": "latest",
-    "react-leaflet": "latest"
-  },
-  "devDependencies": {}
+    "react-leaflet": "latest",
+    "recharts": "^3.8.1",
+    "vite": "latest"
+  }
 }
