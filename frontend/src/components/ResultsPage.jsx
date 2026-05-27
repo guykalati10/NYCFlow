@@ -14,6 +14,7 @@ import {
 
 export default function ResultsPage({ result, settings, onNewTrip }) {
   const [openDay, setOpenDay] = useState(null);
+  const [isFitnessOpen, setIsFitnessOpen] = useState(false);
   const [selectedStop, setSelectedStop] = useState(null);
   const dayLabel = settings.days === 1 ? "1 day" : `${settings.days} days`;
   const fitnessData = result.fitness_history.map((fitness, index) => ({
@@ -77,26 +78,36 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
             ))}
           </div>
 
-          <section className="fitness-panel">
-            <h2>Fitness Progress</h2>
-            <ResponsiveContainer width="100%" height={220}>
-              <LineChart data={fitnessData} margin={{ top: 8, right: 12, bottom: 8, left: -12 }}>
-                <XAxis dataKey="generation" tick={{ fontSize: 11 }} />
-                <YAxis tick={{ fontSize: 11 }} width={42} />
-                <Tooltip
-                  formatter={(value) => [Number(value).toFixed(2), "Best fitness"]}
-                  labelFormatter={(label) => `Generation ${label}`}
-                />
-                <Line
-                  type="monotone"
-                  dataKey="fitness"
-                  stroke="#2563eb"
-                  strokeWidth={3}
-                  dot={false}
-                  activeDot={{ r: 5 }}
-                />
-              </LineChart>
-            </ResponsiveContainer>
+          <section className={`fitness-panel ${isFitnessOpen ? "open" : ""}`}>
+            <button
+              type="button"
+              className="fitness-toggle"
+              onClick={() => setIsFitnessOpen((current) => !current)}
+            >
+              <span>Fitness Progress</span>
+              <small>{isFitnessOpen ? "Hide" : "Show"}</small>
+            </button>
+
+            <div className="fitness-content">
+              <ResponsiveContainer width="100%" height={220}>
+                <LineChart data={fitnessData} margin={{ top: 8, right: 12, bottom: 8, left: -12 }}>
+                  <XAxis dataKey="generation" tick={{ fontSize: 11 }} />
+                  <YAxis tick={{ fontSize: 11 }} width={42} />
+                  <Tooltip
+                    formatter={(value) => [Number(value).toFixed(2), "Best fitness"]}
+                    labelFormatter={(label) => `Generation ${label}`}
+                  />
+                  <Line
+                    type="monotone"
+                    dataKey="fitness"
+                    stroke="#2563eb"
+                    strokeWidth={3}
+                    dot={false}
+                    activeDot={{ r: 5 }}
+                  />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
           </section>
         </aside>
 
