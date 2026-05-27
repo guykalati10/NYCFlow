@@ -25,6 +25,17 @@ SPREAD_DAY_PENALTY_PER_KM = 0.4
 DUPLICATE_PLACE_PENALTY = 15.0
 
 
+def day_center(day: list[dict]) -> tuple[float, float] | None:
+    places = [get_place(item) for item in day]
+
+    if not places:
+        return None
+
+    center_latitude = sum(place["latitude"] for place in places) / len(places)
+    center_longitude = sum(place["longitude"] for place in places) / len(places)
+    return center_latitude, center_longitude
+
+
 def place_score(place: dict, selected_interests: set[str]) -> float:
     category = str(place.get("category", "")).lower()
     importance = str(place.get("importance", "regular")).lower()
@@ -93,10 +104,12 @@ def daily_distance_penalty(trip: list[list[dict]]) -> float:
     for day in trip:
         distance = trip_day_distance(day)
 
-        if distance > 45:
-            penalty += 35 + (distance - 45) * 2.0
-        elif distance > 30:
-            penalty += 12 + (distance - 30) * 1.0
+        if distance > 25:
+            penalty += 35 + (distance - 25) * 3.0
+        elif distance > 20:
+            penalty += 18 + (distance - 20) * 2.0
+        elif distance > 15:
+            penalty += 6 + (distance - 15) * 1.2
 
     return penalty
 
@@ -107,8 +120,8 @@ def day_compactness_score(day: list[dict]) -> float:
     if not places:
         return 0.0
 
-    center_latitude = sum(place["latitude"] for place in places) / len(places)
-    center_longitude = sum(place["longitude"] for place in places) / len(places)
+    center = day_center(day)
+    center_latitude, center_longitude = center
 
     distances_from_center = [
         haversine_distance(
@@ -132,6 +145,102 @@ def day_compactness_score(day: list[dict]) -> float:
 
 def compactness_score(trip: list[list[dict]]) -> float:
     return sum(day_compactness_score(day) for day in trip)
+
+
+def day_center_overlap_penalty(trip: list[list[dict]]) -> float:
+    centers = [day_center(day) for day in trip]
+    centers = [center for center in centers if center is not None]
+    penalty = 0.0
+
+    for first_index in range(len(centers)):
+        for second_index in range(first_index + 1, len(centers)):
+            first_latitude, first_longitude = centers[first_index]
+            second_latitude, second_longitude = centers[second_index]
+            distance = haversine_distance(
+                first_latitude,
+                first_longitude,
+                second_latitude,
+                second_longitude,
+            )
+
+            if distance < 1.5:
+                penalty += 9
+            elif distance < 3:
+                penalty += 6
+            elif distance < 5:
+                penalty += 3
+
+    return penalty
+
+
+def cross_day_place_overlap_penalty(trip: list[list[dict]]) -> float:
+    penalty = 0.0
+
+    for first_day_index in range(len(trip)):
+        first_day_places = [get_place(item) for item in trip[first_day_index]]
+
+        for second_day_index in range(first_day_index + 1, len(trip)):
+            second_day_places = [get_place(item) for item in trip[second_day_index]]
+
+            for first_place in first_day_places:
+                for second_place in second_day_places:
+                    distance = haversine_distance(
+                        first_place["latitude"],
+                        first_place["longitude"],
+                        second_place["latitude"],
+                        second_place["longitude"],
+                    )
+
+                    if distance < 0.5:
+                        penalty += 1
+                    elif distance < 1.0:
+                        penalty += 0.5
+
+    return penalty
+
+
+def isolated_food_stop_penalty(trip: list[list[dict]]) -> float:
+    penalty = 0.0
+
+    for day in trip:
+        places = [get_place(item) for item in day]
+        non_food_places = [
+            place
+            for place in places
+            if str(place.get("type", "")).lower() not in {"breakfast", "meal"}
+        ]
+
+        if not non_food_places:
+            continue
+
+        center_latitude = sum(place["latitude"] for place in non_food_places) / len(
+            non_food_places
+        )
+        center_longitude = sum(place["longitude"] for place in non_food_places) / len(
+            non_food_places
+        )
+
+        for place in places:
+            place_type = str(place.get("type", "")).lower()
+
+            if place_type not in {"breakfast", "meal"}:
+                continue
+
+            distance = haversine_distance(
+                center_latitude,
+                center_longitude,
+                place["latitude"],
+                place["longitude"],
+            )
+
+            if distance > 8:
+                penalty += 45
+            elif distance > 5:
+                penalty += 20
+            elif distance > 3:
+                penalty += 8
+
+    return penalty
 
 
 def interest_coverage_score(trip: list[list[dict]], selected_interests: set[str]) -> float:
@@ -173,6 +282,9 @@ def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]
     score -= daily_distance_penalty(trip)
     score -= big_jump_penalty(trip)
     score -= duplicate_penalty(trip)
+    score -= day_center_overlap_penalty(trip)
+    score -= cross_day_place_overlap_penalty(trip)
+    score -= isolated_food_stop_penalty(trip)
     score += compactness_score(trip)
     score += interest_coverage_score(trip, interests)
 
