@@ -88,12 +88,12 @@ def big_jump_penalty(trip: list[list[dict]]) -> float:
                 next_place["longitude"],
             )
 
-            if distance > 15:
-                penalty += 18 + (distance - 15) * 2.0
-            elif distance > 10:
-                penalty += 8 + (distance - 10) * 1.2
+            if distance > 12:
+                penalty += 45 + (distance - 12) * 6
+            elif distance > 8:
+                penalty += 18 + (distance - 8) * 3
             elif distance > 5:
-                penalty += 2 + (distance - 5) * 0.5
+                penalty += 6 + (distance - 5) * 1.5
 
     return penalty
 
@@ -104,12 +104,12 @@ def daily_distance_penalty(trip: list[list[dict]]) -> float:
     for day in trip:
         distance = trip_day_distance(day)
 
-        if distance > 25:
-            penalty += 35 + (distance - 25) * 3.0
-        elif distance > 20:
-            penalty += 18 + (distance - 20) * 2.0
+        if distance > 30:
+            penalty += 70 + (distance - 30) * 8
+        elif distance > 22:
+            penalty += 28 + (distance - 22) * 4
         elif distance > 15:
-            penalty += 6 + (distance - 15) * 1.2
+            penalty += 10 + (distance - 15) * 1.5
 
     return penalty
 
@@ -147,6 +147,36 @@ def compactness_score(trip: list[list[dict]]) -> float:
     return sum(day_compactness_score(day) for day in trip)
 
 
+def day_outlier_penalty(trip: list[list[dict]]) -> float:
+    penalty = 0.0
+
+    for day in trip:
+        center = day_center(day)
+
+        if center is None:
+            continue
+
+        center_latitude, center_longitude = center
+
+        for item in day:
+            place = get_place(item)
+            distance = haversine_distance(
+                center_latitude,
+                center_longitude,
+                place["latitude"],
+                place["longitude"],
+            )
+
+            if distance > 10:
+                penalty += 60
+            elif distance > 7:
+                penalty += 25
+            elif distance > 4:
+                penalty += 8
+
+    return penalty
+
+
 def day_center_overlap_penalty(trip: list[list[dict]]) -> float:
     centers = [day_center(day) for day in trip]
     centers = [center for center in centers if center is not None]
@@ -163,12 +193,10 @@ def day_center_overlap_penalty(trip: list[list[dict]]) -> float:
                 second_longitude,
             )
 
-            if distance < 1.5:
-                penalty += 9
-            elif distance < 3:
-                penalty += 6
-            elif distance < 5:
-                penalty += 3
+            if distance < 1.0:
+                penalty += 4
+            elif distance < 2.0:
+                penalty += 2
 
     return penalty
 
@@ -281,9 +309,9 @@ def calculate_trip_fitness(trip: list[list[dict]], selected_interests: list[str]
     score -= daily_distance * DISTANCE_PENALTY_PER_KM
     score -= daily_distance_penalty(trip)
     score -= big_jump_penalty(trip)
+    score -= day_outlier_penalty(trip)
     score -= duplicate_penalty(trip)
     score -= day_center_overlap_penalty(trip)
-    score -= cross_day_place_overlap_penalty(trip)
     score -= isolated_food_stop_penalty(trip)
     score += compactness_score(trip)
     score += interest_coverage_score(trip, interests)
