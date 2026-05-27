@@ -14,7 +14,7 @@ import {
 
 export default function ResultsPage({ result, settings, onNewTrip }) {
   const [openDay, setOpenDay] = useState(null);
-  const [isFitnessOpen, setIsFitnessOpen] = useState(false);
+  const [fitnessOpen, setFitnessOpen] = useState(false);
   const [selectedStop, setSelectedStop] = useState(null);
   const dayLabel = settings.days === 1 ? "1 day" : `${settings.days} days`;
   const fitnessData = result.fitness_history.map((fitness, index) => ({
@@ -78,17 +78,18 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
             ))}
           </div>
 
-          <section className={`fitness-panel ${isFitnessOpen ? "open" : ""}`}>
+          <section className="fitness-panel">
             <button
               type="button"
               className="fitness-toggle"
-              onClick={() => setIsFitnessOpen((current) => !current)}
+              onClick={() => setFitnessOpen((current) => !current)}
             >
               <span>Fitness Progress</span>
-              <small>{isFitnessOpen ? "Hide" : "Show"}</small>
+              <small>{fitnessOpen ? "Hide" : "Show"}</small>
             </button>
 
-            <div className="fitness-content">
+            {fitnessOpen ? (
+            <div className="fitness-chart">
               <ResponsiveContainer width="100%" height={220}>
                 <LineChart data={fitnessData} margin={{ top: 8, right: 12, bottom: 8, left: -12 }}>
                   <XAxis dataKey="generation" tick={{ fontSize: 11 }} />
@@ -104,10 +105,11 @@ export default function ResultsPage({ result, settings, onNewTrip }) {
                     strokeWidth={3}
                     dot={false}
                     activeDot={{ r: 5 }}
-                  />
-                </LineChart>
-              </ResponsiveContainer>
+                />
+              </LineChart>
+            </ResponsiveContainer>
             </div>
+            ) : null}
           </section>
         </aside>
 
