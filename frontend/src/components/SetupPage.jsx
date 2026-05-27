@@ -4,9 +4,9 @@ import Logo from "./Logo.jsx";
 const INTERESTS = ["museum", "park", "music", "theater", "comedy"];
 
 export default function SetupPage({ onGenerateTrip, loading, error }) {
-  const [days, setDays] = useState(2);
+  const [days, setDays] = useState(3);
   const [pace, setPace] = useState("regular");
-  const [interests, setInterests] = useState(["museum", "park", "music"]);
+  const [interests, setInterests] = useState([]);
 
   function toggleInterest(interest) {
     setInterests((current) =>
@@ -47,13 +47,16 @@ export default function SetupPage({ onGenerateTrip, loading, error }) {
         <div className="form-stack">
           <label>
             Number of days
-            <input
-              type="number"
-              min="1"
-              max="7"
+            <select
               value={days}
-              onChange={(event) => setDays(event.target.value)}
-            />
+              onChange={(event) => setDays(Number(event.target.value))}
+            >
+              <option value={1}>1 day</option>
+              <option value={2}>2 days</option>
+              <option value={3}>3 days</option>
+              <option value={4}>4 days</option>
+              <option value={5}>5 days</option>
+            </select>
           </label>
 
           <label>
